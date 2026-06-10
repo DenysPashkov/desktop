@@ -644,6 +644,7 @@ var gZenMarketplaceManager = {
 
 const kZenExtendedSidebar = "zen.view.sidebar-expanded";
 const kZenSingleToolbar = "zen.view.use-single-toolbar";
+const kZenVerticalTabs = "zen.tabs.vertical";
 
 var gZenLooksAndFeel = {
   init() {
@@ -652,11 +653,11 @@ var gZenLooksAndFeel = {
     }
     this.__hasInitialized = true;
     gZenMarketplaceManager.init();
-    for (const pref of [kZenExtendedSidebar, kZenSingleToolbar]) {
+    for (const pref of [kZenExtendedSidebar, kZenSingleToolbar, kZenVerticalTabs]) {
       Services.prefs.addObserver(pref, this);
     }
     window.addEventListener("unload", () => {
-      for (const pref of [kZenExtendedSidebar, kZenSingleToolbar]) {
+      for (const pref of [kZenExtendedSidebar, kZenSingleToolbar, kZenVerticalTabs]) {
         Services.prefs.removeObserver(pref, this);
       }
     });
@@ -670,7 +671,14 @@ var gZenLooksAndFeel = {
   applySidebarLayout() {
     const isSingleToolbar = Services.prefs.getBoolPref(kZenSingleToolbar);
     const isExtendedSidebar = Services.prefs.getBoolPref(kZenExtendedSidebar);
+    // The sidebar layout options only make sense with vertical tabs
+    const isVerticalTabs = Services.prefs.getBoolPref(kZenVerticalTabs, true);
     for (const layout of document.getElementById("zenLayoutList").children) {
+      if (isVerticalTabs) {
+        layout.removeAttribute("disabled");
+      } else {
+        layout.setAttribute("disabled", "true");
+      }
       layout.classList.remove("selected");
       if (layout.getAttribute("layout") == "single" && isSingleToolbar) {
         layout.classList.add("selected");
@@ -1135,6 +1143,12 @@ var gZenCKSSettings = {
 };
 
 Preferences.addAll([
+  {
+    id: "zen.tabs.vertical",
+    type: "bool",
+    default: true,
+    inverted: true,
+  },
   {
     id: "zen.view.compact.toolbar-flash-popup",
     type: "bool",

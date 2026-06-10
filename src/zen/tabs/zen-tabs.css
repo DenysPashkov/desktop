@@ -5,6 +5,7 @@
  */
 
 @import url('chrome://browser/content/zen-styles/zen-tabs/vertical-tabs.css');
+@import url('chrome://browser/content/zen-styles/zen-tabs/horizontal-tabs.css');
 
 #zen-tabbox-wrapper {
   position: relative;
@@ -58,6 +59,12 @@
 
 /* Exclude these complex fixes if in compact mode */
 :root:not([zen-compact-mode='true']) {
+
+  /* These window-buttons fixes only apply to the vertical tabs layouts:
+   * in horizontal tabs mode the collapsed toolbox is a fixed side rail
+   * and the window controls have their own placement. */
+  /* stylelint-disable-next-line media-query-no-invalid */
+  @media -moz-pref('zen.tabs.vertical') {
 
   /* --- Fix: Right Sidebar + Collapsed + Standard Window Buttons --- */
   &[zen-right-side='true']:not([zen-sidebar-expanded='true']):not([zen-window-buttons-reversed='true']) {
@@ -124,6 +131,8 @@
         margin-left: calc(-1 * var(--zen-toolbox-max-width) + var(--zen-element-separation) + 4px);
       }
     }
+  }
+
   }
 }
 

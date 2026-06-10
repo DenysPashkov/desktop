@@ -130,6 +130,9 @@ export class nsZenWorkspace extends MozXULElement {
     this.initializeAttributeInheritance();
 
     this.scrollbox = this.querySelector("arrowscrollbox");
+    if (!Services.prefs.getBoolPref("zen.tabs.vertical", true)) {
+      this.scrollbox.setAttribute("orient", "horizontal");
+    }
     this.scrollbox.smoothScroll = Services.prefs.getBoolPref(
       "zen.startup.smooth-scroll-in-tabs",
       false

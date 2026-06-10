@@ -1,0 +1,1742 @@
+{
+  ".github/workflows/src/generate_release_notes.sh": {
+    "mtime": 1781035391.5565686,
+    "ast_hash": "aa9b1fb0251a05df1a897646be55586e",
+    "semantic_hash": "aa9b1fb0251a05df1a897646be55586e"
+  },
+  ".github/workflows/src/release-build.sh": {
+    "mtime": 1781035391.556693,
+    "ast_hash": "5df76fd627c0048947d7d31209d14be1",
+    "semantic_hash": "5df76fd627c0048947d7d31209d14be1"
+  },
+  "babel.config.json": {
+    "mtime": 1781035391.55922,
+    "ast_hash": "0ef2923f1fdaa508842a5a80d92ecfb9",
+    "semantic_hash": "0ef2923f1fdaa508842a5a80d92ecfb9"
+  },
+  "configs/dumps/search-config-v2.json": {
+    "mtime": 1781035391.5913723,
+    "ast_hash": "e61fbbd336db0e2be39ec62b6c74c87a",
+    "semantic_hash": "e61fbbd336db0e2be39ec62b6c74c87a"
+  },
+  "eslint.config.mjs": {
+    "mtime": 1781035391.5981812,
+    "ast_hash": "9d8be4a041830f8db119c8889f5446aa",
+    "semantic_hash": "9d8be4a041830f8db119c8889f5446aa"
+  },
+  "locales/update-supported-languages.sh": {
+    "mtime": 1781035391.6775007,
+    "ast_hash": "2a38a9f239303373ccaf0d452b2ee862",
+    "semantic_hash": "2a38a9f239303373ccaf0d452b2ee862"
+  },
+  "package.json": {
+    "mtime": 1781035391.6959949,
+    "ast_hash": "733b085bd2382de14c8f7fb7d3f1316b",
+    "semantic_hash": "733b085bd2382de14c8f7fb7d3f1316b"
+  },
+  "scripts/check_rc_response.py": {
+    "mtime": 1781035391.7022686,
+    "ast_hash": "80e22a45ada8d37262ca93c72bd1f0a6",
+    "semantic_hash": "80e22a45ada8d37262ca93c72bd1f0a6"
+  },
+  "scripts/copy_language_pack.py": {
+    "mtime": 1781035391.7023857,
+    "ast_hash": "05159f5ad6f94499865a4f2e37fbccd9",
+    "semantic_hash": "05159f5ad6f94499865a4f2e37fbccd9"
+  },
+  "scripts/download-language-packs.sh": {
+    "mtime": 1781035391.7025063,
+    "ast_hash": "e435c368727d74e449113471957ec557",
+    "semantic_hash": "e435c368727d74e449113471957ec557"
+  },
+  "scripts/download_pgo_extended_corpus.py": {
+    "mtime": 1781035391.7026148,
+    "ast_hash": "06ab8e9600ed44d86b172e67da76d976",
+    "semantic_hash": "06ab8e9600ed44d86b172e67da76d976"
+  },
+  "scripts/fetch-formal-git-components.sh": {
+    "mtime": 1781035391.7027304,
+    "ast_hash": "517f997ca8f1a1832eb39fe93bb1c32a",
+    "semantic_hash": "517f997ca8f1a1832eb39fe93bb1c32a"
+  },
+  "scripts/import_external_tests.py": {
+    "mtime": 1781035391.7028725,
+    "ast_hash": "f51c08ee2c7957746df633f4632d7a5f",
+    "semantic_hash": "f51c08ee2c7957746df633f4632d7a5f"
+  },
+  "scripts/json_with_comments.py": {
+    "mtime": 1781035391.703079,
+    "ast_hash": "6a5a60dcf633582d28260029b1f4dd31",
+    "semantic_hash": "6a5a60dcf633582d28260029b1f4dd31"
+  },
+  "scripts/mar_sign.sh": {
+    "mtime": 1781035391.703231,
+    "ast_hash": "6b9f55c894f7bce418d912d20ea2096a",
+    "semantic_hash": "6b9f55c894f7bce418d912d20ea2096a"
+  },
+  "scripts/mar_verify.sh": {
+    "mtime": 1781035391.7033794,
+    "ast_hash": "ca9bcb393ad51707a092aa55601a5eee",
+    "semantic_hash": "ca9bcb393ad51707a092aa55601a5eee"
+  },
+  "scripts/prepare-flatpak-release.py": {
+    "mtime": 1781035391.7035024,
+    "ast_hash": "bffa737c7b192ed1e05e9bf9275efe49",
+    "semantic_hash": "bffa737c7b192ed1e05e9bf9275efe49"
+  },
+  "scripts/recalculate-patches.sh": {
+    "mtime": 1781035391.7036068,
+    "ast_hash": "c0a8966f2b22d0a315f5d90df259516a",
+    "semantic_hash": "c0a8966f2b22d0a315f5d90df259516a"
+  },
+  "scripts/remove-failed-jobs.sh": {
+    "mtime": 1781035391.703716,
+    "ast_hash": "07a0111a08f0f4fd9d6ea29a039ccf4c",
+    "semantic_hash": "07a0111a08f0f4fd9d6ea29a039ccf4c"
+  },
+  "scripts/run_tests.py": {
+    "mtime": 1781035391.7038367,
+    "ast_hash": "2ca6879bc3f12a03980b0e62b1d2db1b",
+    "semantic_hash": "2ca6879bc3f12a03980b0e62b1d2db1b"
+  },
+  "scripts/update-surfer.sh": {
+    "mtime": 1781035391.7039626,
+    "ast_hash": "af98a0c5b408c7841c5a7c3d6e8c7200",
+    "semantic_hash": "af98a0c5b408c7841c5a7c3d6e8c7200"
+  },
+  "scripts/update_en_US_packs.py": {
+    "mtime": 1781035391.7040834,
+    "ast_hash": "ba56772218247967dc6af94edaeb26f2",
+    "semantic_hash": "ba56772218247967dc6af94edaeb26f2"
+  },
+  "scripts/update_external_patches.py": {
+    "mtime": 1781035391.7042434,
+    "ast_hash": "f54c78ad69c8f9fdbec91a8e007158af",
+    "semantic_hash": "f54c78ad69c8f9fdbec91a8e007158af"
+  },
+  "scripts/update_ff.py": {
+    "mtime": 1781035391.7043583,
+    "ast_hash": "d60692607d651e704ee776184a7e2cf4",
+    "semantic_hash": "d60692607d651e704ee776184a7e2cf4"
+  },
+  "scripts/update_service_dumps.py": {
+    "mtime": 1781035391.7045033,
+    "ast_hash": "9a94ff3678af825b01a232178a0cf25c",
+    "semantic_hash": "9a94ff3678af825b01a232178a0cf25c"
+  },
+  "scripts/update_ts_types.py": {
+    "mtime": 1781035391.7046297,
+    "ast_hash": "475afa9fb6cad8db48f95703be8f2932",
+    "semantic_hash": "475afa9fb6cad8db48f95703be8f2932"
+  },
+  "src/browser/base/content/zen-panels/emojis-picker.inc": {
+    "mtime": 1781035391.7112935,
+    "ast_hash": "14bffbfd9163fd07bd95f250ab25d4ac",
+    "semantic_hash": "14bffbfd9163fd07bd95f250ab25d4ac"
+  },
+  "src/browser/base/content/zen-panels/folders-search.inc": {
+    "mtime": 1781035391.711412,
+    "ast_hash": "4695fc61f7a25965251ecb6a0c18825d",
+    "semantic_hash": "4695fc61f7a25965251ecb6a0c18825d"
+  },
+  "src/browser/base/content/zen-panels/popups.inc": {
+    "mtime": 1781035391.711585,
+    "ast_hash": "c862f657780bcc0ee0059b1ff2f1bcb4",
+    "semantic_hash": "c862f657780bcc0ee0059b1ff2f1bcb4"
+  },
+  "src/browser/base/content/zen-panels/site-data.inc": {
+    "mtime": 1781035391.711764,
+    "ast_hash": "0c61b98cd24e2c77904e6893aaaeb6b8",
+    "semantic_hash": "0c61b98cd24e2c77904e6893aaaeb6b8"
+  },
+  "src/browser/base/content/zen-panels/theme-picker.inc": {
+    "mtime": 1781035391.712074,
+    "ast_hash": "20dda3f84890860a059dcc0c75b82596",
+    "semantic_hash": "20dda3f84890860a059dcc0c75b82596"
+  },
+  "src/browser/components/preferences/zen-settings.js": {
+    "mtime": 1781035391.7199006,
+    "ast_hash": "72ea25948e8157ff03918bc6960639b6",
+    "semantic_hash": "72ea25948e8157ff03918bc6960639b6"
+  },
+  "src/browser/themes/shared/zen-icons/check_unused_icons.py": {
+    "mtime": 1781035391.7352695,
+    "ast_hash": "109b17c4a0daefc950f14a73f49b709e",
+    "semantic_hash": "109b17c4a0daefc950f14a73f49b709e"
+  },
+  "src/browser/themes/shared/zen-icons/update-resources.sh": {
+    "mtime": 1781035391.834471,
+    "ast_hash": "461e949bcc26e970d028e7128d62ecb4",
+    "semantic_hash": "461e949bcc26e970d028e7128d62ecb4"
+  },
+  "src/external-patches/manifest.json": {
+    "mtime": 1781035391.8435316,
+    "ast_hash": "b3082805f020e188e57a0fd75212b888",
+    "semantic_hash": "b3082805f020e188e57a0fd75212b888"
+  },
+  "src/toolkit/profile/zenToolkitProfileServiceDefaultOverride.h": {
+    "mtime": 1781035391.856977,
+    "ast_hash": "2e07f8cfaaa9de87e1d13592792dd404",
+    "semantic_hash": "2e07f8cfaaa9de87e1d13592792dd404"
+  },
+  "src/zen/@types/index.d.ts": {
+    "mtime": 1781035391.8641784,
+    "ast_hash": "b82096b9da7640224863df774de208f1",
+    "semantic_hash": "b82096b9da7640224863df774de208f1"
+  },
+  "src/zen/@types/lib.gecko.darwin.d.ts": {
+    "mtime": 1781035391.864395,
+    "ast_hash": "3f786f19ec73fb5e2ecbd6e555a6ad35",
+    "semantic_hash": "3f786f19ec73fb5e2ecbd6e555a6ad35"
+  },
+  "src/zen/@types/lib.gecko.dom.d.ts": {
+    "mtime": 1781035391.8663201,
+    "ast_hash": "733650b908d314391e5a737c620806e1",
+    "semantic_hash": "733650b908d314391e5a737c620806e1"
+  },
+  "src/zen/@types/lib.gecko.glean.d.ts": {
+    "mtime": 1781035391.8673165,
+    "ast_hash": "8e52276b127f6789bcdbe8454f545384",
+    "semantic_hash": "8e52276b127f6789bcdbe8454f545384"
+  },
+  "src/zen/@types/lib.gecko.linux.d.ts": {
+    "mtime": 1781035391.8677616,
+    "ast_hash": "9616ca9e0ecb574b55bb310b33061402",
+    "semantic_hash": "9616ca9e0ecb574b55bb310b33061402"
+  },
+  "src/zen/@types/lib.gecko.modules.d.ts": {
+    "mtime": 1781035391.8680973,
+    "ast_hash": "008e2be0bbb852b43c9405b521886d81",
+    "semantic_hash": "008e2be0bbb852b43c9405b521886d81"
+  },
+  "src/zen/@types/lib.gecko.nsresult.d.ts": {
+    "mtime": 1781035391.8682787,
+    "ast_hash": "c536a8faac025b13e272ceae4b3d9733",
+    "semantic_hash": "c536a8faac025b13e272ceae4b3d9733"
+  },
+  "src/zen/@types/lib.gecko.services.d.ts": {
+    "mtime": 1781035391.8684247,
+    "ast_hash": "105b33911f3c8d3792ef7fe89335967c",
+    "semantic_hash": "105b33911f3c8d3792ef7fe89335967c"
+  },
+  "src/zen/@types/lib.gecko.tweaks.d.ts": {
+    "mtime": 1781035391.8685875,
+    "ast_hash": "7d590a962ce0841a76ff1a651b34da1e",
+    "semantic_hash": "7d590a962ce0841a76ff1a651b34da1e"
+  },
+  "src/zen/@types/lib.gecko.win32.d.ts": {
+    "mtime": 1781035391.8688555,
+    "ast_hash": "5afbc4b6f67b98493b6ac21edca5f2fd",
+    "semantic_hash": "5afbc4b6f67b98493b6ac21edca5f2fd"
+  },
+  "src/zen/@types/lib.gecko.xpcom.d.ts": {
+    "mtime": 1781035391.870378,
+    "ast_hash": "64ea8424a8fe06489cccaf7d370da1f2",
+    "semantic_hash": "64ea8424a8fe06489cccaf7d370da1f2"
+  },
+  "src/zen/@types/lib.gecko.xpidl.d.ts": {
+    "mtime": 1781035391.8706133,
+    "ast_hash": "2326988424289dbeb18184580c568136",
+    "semantic_hash": "2326988424289dbeb18184580c568136"
+  },
+  "src/zen/@types/zen.d.ts": {
+    "mtime": 1781035391.8708627,
+    "ast_hash": "ad1edab854ad4cfaeab169c1f28e5d81",
+    "semantic_hash": "ad1edab854ad4cfaeab169c1f28e5d81"
+  },
+  "src/zen/boosts/ZenBoostStyles.sys.mjs": {
+    "mtime": 1781035391.8711886,
+    "ast_hash": "587025bdeaf7a64e3748ce9bedbc501d",
+    "semantic_hash": "587025bdeaf7a64e3748ce9bedbc501d"
+  },
+  "src/zen/boosts/ZenBoostsEditor.mjs": {
+    "mtime": 1781035391.8713918,
+    "ast_hash": "ae61bf0eada0f4682b4dd6fbfd147b2a",
+    "semantic_hash": "ae61bf0eada0f4682b4dd6fbfd147b2a"
+  },
+  "src/zen/boosts/ZenBoostsManager.sys.mjs": {
+    "mtime": 1781035391.8715563,
+    "ast_hash": "2c5113f549d0c99dacc6032cea9b295f",
+    "semantic_hash": "2c5113f549d0c99dacc6032cea9b295f"
+  },
+  "src/zen/boosts/ZenSelectorComponent.sys.mjs": {
+    "mtime": 1781035391.8717213,
+    "ast_hash": "683314119903c1e5ac19645a844c0293",
+    "semantic_hash": "683314119903c1e5ac19645a844c0293"
+  },
+  "src/zen/boosts/ZenZapDissolve.sys.mjs": {
+    "mtime": 1781035391.871894,
+    "ast_hash": "9e9c96c8bc8d6a82bbd036bd5a0e3db5",
+    "semantic_hash": "9e9c96c8bc8d6a82bbd036bd5a0e3db5"
+  },
+  "src/zen/boosts/ZenZapOverlayChild.sys.mjs": {
+    "mtime": 1781035391.8720741,
+    "ast_hash": "4ba9c9f067f22822c0317462220942b2",
+    "semantic_hash": "4ba9c9f067f22822c0317462220942b2"
+  },
+  "src/zen/boosts/actors/ZenBoostsChild.sys.mjs": {
+    "mtime": 1781035391.8725343,
+    "ast_hash": "33c0f0b0b8654fc2581421a655946424",
+    "semantic_hash": "33c0f0b0b8654fc2581421a655946424"
+  },
+  "src/zen/boosts/actors/ZenBoostsParent.sys.mjs": {
+    "mtime": 1781035391.8727553,
+    "ast_hash": "19e42c55cf1e82168dbe45cd082ca61a",
+    "semantic_hash": "19e42c55cf1e82168dbe45cd082ca61a"
+  },
+  "src/zen/boosts/gtest/TestZenBoostsAccentCache.cpp": {
+    "mtime": 1781035391.8731964,
+    "ast_hash": "a384b34b54076724a17b4e7ca6721a53",
+    "semantic_hash": "a384b34b54076724a17b4e7ca6721a53"
+  },
+  "src/zen/boosts/gtest/TestZenBoostsColorFilter.cpp": {
+    "mtime": 1781035391.87336,
+    "ast_hash": "872b671b34cbeb8381be17cdca47f52d",
+    "semantic_hash": "872b671b34cbeb8381be17cdca47f52d"
+  },
+  "src/zen/boosts/gtest/TestZenBoostsResolveStyleColor.cpp": {
+    "mtime": 1781035391.8734713,
+    "ast_hash": "d4e8837a6450ca349db7c5d9b1f5a0ff",
+    "semantic_hash": "d4e8837a6450ca349db7c5d9b1f5a0ff"
+  },
+  "src/zen/boosts/nsZenBCOverrides.cpp": {
+    "mtime": 1781035391.8741589,
+    "ast_hash": "5cda47f59a8201b587f2762b37d7925b",
+    "semantic_hash": "5cda47f59a8201b587f2762b37d7925b"
+  },
+  "src/zen/boosts/nsZenBoostsBackend.cpp": {
+    "mtime": 1781035391.8743563,
+    "ast_hash": "a59d202d8f102ce169e5f4d93381f575",
+    "semantic_hash": "a59d202d8f102ce169e5f4d93381f575"
+  },
+  "src/zen/boosts/nsZenBoostsBackend.h": {
+    "mtime": 1781035391.874525,
+    "ast_hash": "83a1b6fd38a0a3e1daa5bf640d3e60bc",
+    "semantic_hash": "83a1b6fd38a0a3e1daa5bf640d3e60bc"
+  },
+  "src/zen/common/ZenPreloadedScripts.js": {
+    "mtime": 1781035391.875562,
+    "ast_hash": "cf1ac1452fa6d4a1cb63c948a3abceec",
+    "semantic_hash": "cf1ac1452fa6d4a1cb63c948a3abceec"
+  },
+  "src/zen/common/emojis/ZenEmojiPicker.mjs": {
+    "mtime": 1781035391.8759227,
+    "ast_hash": "6708aa0fcbc0276c6477b9743263cbc5",
+    "semantic_hash": "6708aa0fcbc0276c6477b9743263cbc5"
+  },
+  "src/zen/common/emojis/ZenEmojisData.min.mjs": {
+    "mtime": 1781035391.876613,
+    "ast_hash": "c935d43c84557b06cf813690dcde35da",
+    "semantic_hash": "c935d43c84557b06cf813690dcde35da"
+  },
+  "src/zen/common/emojis/fetch_emojis.py": {
+    "mtime": 1781035391.8767858,
+    "ast_hash": "74de72ee7db60dd2e6067a93bcee6763",
+    "semantic_hash": "74de72ee7db60dd2e6067a93bcee6763"
+  },
+  "src/zen/common/modules/ZenCommonUtils.mjs": {
+    "mtime": 1781035391.877118,
+    "ast_hash": "0a0c164b1a63fcc178876995f621cea9",
+    "semantic_hash": "0a0c164b1a63fcc178876995f621cea9"
+  },
+  "src/zen/common/modules/ZenHasPolyfill.mjs": {
+    "mtime": 1781035391.8772671,
+    "ast_hash": "929ee6c2f4ec2e1902b037e0f0dc7ea1",
+    "semantic_hash": "929ee6c2f4ec2e1902b037e0f0dc7ea1"
+  },
+  "src/zen/common/modules/ZenMenubar.mjs": {
+    "mtime": 1781035391.877467,
+    "ast_hash": "cfeb3373252915aa3479b2bec9b9d509",
+    "semantic_hash": "cfeb3373252915aa3479b2bec9b9d509"
+  },
+  "src/zen/common/modules/ZenSessionStore.mjs": {
+    "mtime": 1781035391.8775923,
+    "ast_hash": "56e805a6033315c9c56c557b3cd8731e",
+    "semantic_hash": "56e805a6033315c9c56c557b3cd8731e"
+  },
+  "src/zen/common/modules/ZenSidebarNotification.mjs": {
+    "mtime": 1781035391.877735,
+    "ast_hash": "2fcdd353106037834a06ae2c891cd4ee",
+    "semantic_hash": "2fcdd353106037834a06ae2c891cd4ee"
+  },
+  "src/zen/common/modules/ZenStartup.mjs": {
+    "mtime": 1781035391.8778818,
+    "ast_hash": "ee25f1d998219ff2570a75aec2e7e6f2",
+    "semantic_hash": "ee25f1d998219ff2570a75aec2e7e6f2"
+  },
+  "src/zen/common/modules/ZenUIManager.mjs": {
+    "mtime": 1781035391.8781452,
+    "ast_hash": "b44e6ffd05603c4f6ffcac7a9be7545f",
+    "semantic_hash": "b44e6ffd05603c4f6ffcac7a9be7545f"
+  },
+  "src/zen/common/modules/ZenUpdates.mjs": {
+    "mtime": 1781035391.8785102,
+    "ast_hash": "ff7bf687f686b8783b0819fd39f15420",
+    "semantic_hash": "ff7bf687f686b8783b0819fd39f15420"
+  },
+  "src/zen/common/sys/ZenActorsManager.sys.mjs": {
+    "mtime": 1781035391.8818157,
+    "ast_hash": "26e79c0f211dd897f8f34a5c3af061bd",
+    "semantic_hash": "26e79c0f211dd897f8f34a5c3af061bd"
+  },
+  "src/zen/common/sys/ZenCustomizableUI.sys.mjs": {
+    "mtime": 1781035391.8819723,
+    "ast_hash": "3a811900f399b1990c0b09798cea8e4f",
+    "semantic_hash": "3a811900f399b1990c0b09798cea8e4f"
+  },
+  "src/zen/common/sys/ZenUIMigration.sys.mjs": {
+    "mtime": 1781035391.8821106,
+    "ast_hash": "40531d9215510392a3dd31d3b9c725f7",
+    "semantic_hash": "40531d9215510392a3dd31d3b9c725f7"
+  },
+  "src/zen/common/sys/ui/ZenProgressBar.sys.mjs": {
+    "mtime": 1781035391.8822901,
+    "ast_hash": "f9ea3f5a51e8b9e4293922e30b86ccac",
+    "semantic_hash": "f9ea3f5a51e8b9e4293922e30b86ccac"
+  },
+  "src/zen/common/sys/ui/ZenSpaceRoutingNavigation.sys.mjs": {
+    "mtime": 1781035391.8824058,
+    "ast_hash": "206cf256f0be2122c9ccf783cf8971b2",
+    "semantic_hash": "206cf256f0be2122c9ccf783cf8971b2"
+  },
+  "src/zen/common/sys/ui/ZenUIComponent.sys.mjs": {
+    "mtime": 1781035391.8825467,
+    "ast_hash": "3dd2cef64f74430f8295ca331810f29b",
+    "semantic_hash": "3dd2cef64f74430f8295ca331810f29b"
+  },
+  "src/zen/common/zen-sets.js": {
+    "mtime": 1781035391.882683,
+    "ast_hash": "7196b76db01600bcbd2af51aa95a59a1",
+    "semantic_hash": "7196b76db01600bcbd2af51aa95a59a1"
+  },
+  "src/zen/common/zenThemeModifier.js": {
+    "mtime": 1781035391.8828378,
+    "ast_hash": "96c544bfaa4013df3dad07f01930f71b",
+    "semantic_hash": "96c544bfaa4013df3dad07f01930f71b"
+  },
+  "src/zen/compact-mode/ZenCompactMode.mjs": {
+    "mtime": 1781035391.8830605,
+    "ast_hash": "0080b5db6d2edcf3d1028b7580a57866",
+    "semantic_hash": "0080b5db6d2edcf3d1028b7580a57866"
+  },
+  "src/zen/downloads/ZenDownloadAnimation.mjs": {
+    "mtime": 1781035391.8840897,
+    "ast_hash": "53445e271557468a172e39e536b77807",
+    "semantic_hash": "53445e271557468a172e39e536b77807"
+  },
+  "src/zen/drag-and-drop/ZenDragAndDrop.js": {
+    "mtime": 1781035391.8847053,
+    "ast_hash": "0e95f031bb6ba66ceed5aef62b87b9ba",
+    "semantic_hash": "0e95f031bb6ba66ceed5aef62b87b9ba"
+  },
+  "src/zen/drag-and-drop/nsZenDragAndDrop.cpp": {
+    "mtime": 1781035391.8852859,
+    "ast_hash": "1572996e5521f248d47cf799aea27f3a",
+    "semantic_hash": "1572996e5521f248d47cf799aea27f3a"
+  },
+  "src/zen/drag-and-drop/nsZenDragAndDrop.h": {
+    "mtime": 1781035391.88541,
+    "ast_hash": "8a4e95d8013fcc27e13bfee21f1adb5b",
+    "semantic_hash": "8a4e95d8013fcc27e13bfee21f1adb5b"
+  },
+  "src/zen/folders/ZenFolder.mjs": {
+    "mtime": 1781035391.885631,
+    "ast_hash": "5fec4cc3fd40a0c4ac86db07feca5ddf",
+    "semantic_hash": "5fec4cc3fd40a0c4ac86db07feca5ddf"
+  },
+  "src/zen/folders/ZenFolders.mjs": {
+    "mtime": 1781035391.8858473,
+    "ast_hash": "27cd9c18c9706141bf4a81d4cf5aa927",
+    "semantic_hash": "27cd9c18c9706141bf4a81d4cf5aa927"
+  },
+  "src/zen/glance/ZenGlanceManager.mjs": {
+    "mtime": 1781035391.886906,
+    "ast_hash": "89f261f22441d9f142b6da2a6ef4bd73",
+    "semantic_hash": "89f261f22441d9f142b6da2a6ef4bd73"
+  },
+  "src/zen/glance/actors/ZenGlanceChild.sys.mjs": {
+    "mtime": 1781035391.8872173,
+    "ast_hash": "f53de94604d09eb05ec4c739c5ebcfca",
+    "semantic_hash": "f53de94604d09eb05ec4c739c5ebcfca"
+  },
+  "src/zen/glance/actors/ZenGlanceParent.sys.mjs": {
+    "mtime": 1781035391.8874729,
+    "ast_hash": "9842a3db7f7c7f9bb25b481f81398b00",
+    "semantic_hash": "9842a3db7f7c7f9bb25b481f81398b00"
+  },
+  "src/zen/glance/tests/GlanceTestUtils.sys.mjs": {
+    "mtime": 1781035391.8879461,
+    "ast_hash": "f8bc92e8a432e5f79a0e8bd2606f530c",
+    "semantic_hash": "f8bc92e8a432e5f79a0e8bd2606f530c"
+  },
+  "src/zen/kbs/ZenKeyboardShortcuts.mjs": {
+    "mtime": 1781035391.8979635,
+    "ast_hash": "b1a1aadf870cdde2c71d8093eb70f2ff",
+    "semantic_hash": "b1a1aadf870cdde2c71d8093eb70f2ff"
+  },
+  "src/zen/live-folders/ZenLiveFolder.sys.mjs": {
+    "mtime": 1781035391.898452,
+    "ast_hash": "b9029d59a3d0fc7426ad9dd4afdc8e90",
+    "semantic_hash": "b9029d59a3d0fc7426ad9dd4afdc8e90"
+  },
+  "src/zen/live-folders/ZenLiveFoldersManager.sys.mjs": {
+    "mtime": 1781035391.8985887,
+    "ast_hash": "b05e960fd82faf9fe402597f48ace0ca",
+    "semantic_hash": "b05e960fd82faf9fe402597f48ace0ca"
+  },
+  "src/zen/live-folders/ZenLiveFoldersUI.mjs": {
+    "mtime": 1781035391.8987207,
+    "ast_hash": "80d553a5344f476006143100b13e149e",
+    "semantic_hash": "80d553a5344f476006143100b13e149e"
+  },
+  "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs": {
+    "mtime": 1781035391.8991232,
+    "ast_hash": "68737ad303c87ad415b9be8f748f9118",
+    "semantic_hash": "68737ad303c87ad415b9be8f748f9118"
+  },
+  "src/zen/live-folders/providers/RssLiveFolder.sys.mjs": {
+    "mtime": 1781035391.8992703,
+    "ast_hash": "e2a97e67f5421312237ef249f6382fbf",
+    "semantic_hash": "e2a97e67f5421312237ef249f6382fbf"
+  },
+  "src/zen/media/ZenMediaController.mjs": {
+    "mtime": 1781035391.899483,
+    "ast_hash": "551f80b4b8d76c13ab61abcad99a65b7",
+    "semantic_hash": "551f80b4b8d76c13ab61abcad99a65b7"
+  },
+  "src/zen/mods/ZenMods.mjs": {
+    "mtime": 1781035391.90006,
+    "ast_hash": "6b858932ccf5c05de32a8a2458472622",
+    "semantic_hash": "6b858932ccf5c05de32a8a2458472622"
+  },
+  "src/zen/mods/ZenStyleSheetCache.cpp": {
+    "mtime": 1781035391.9003716,
+    "ast_hash": "2cf054c2453fec92615dc27d729cc64b",
+    "semantic_hash": "2cf054c2453fec92615dc27d729cc64b"
+  },
+  "src/zen/mods/ZenStyleSheetCache.h": {
+    "mtime": 1781035391.9004803,
+    "ast_hash": "a0545906ce2105acd63e8daa0cbc1753",
+    "semantic_hash": "a0545906ce2105acd63e8daa0cbc1753"
+  },
+  "src/zen/mods/actors/ZenModsMarketplaceChild.sys.mjs": {
+    "mtime": 1781035391.9007432,
+    "ast_hash": "d43f5422d5fa9a672742f63b0363c1ad",
+    "semantic_hash": "d43f5422d5fa9a672742f63b0363c1ad"
+  },
+  "src/zen/mods/actors/ZenModsMarketplaceParent.sys.mjs": {
+    "mtime": 1781035391.9008627,
+    "ast_hash": "8b8e3196a717274dff3948dffd749be0",
+    "semantic_hash": "8b8e3196a717274dff3948dffd749be0"
+  },
+  "src/zen/mods/nsZenModsBackend.cpp": {
+    "mtime": 1781035391.9015326,
+    "ast_hash": "5205e9f6135a46c377fdee5e215d61a7",
+    "semantic_hash": "5205e9f6135a46c377fdee5e215d61a7"
+  },
+  "src/zen/mods/nsZenModsBackend.h": {
+    "mtime": 1781035391.90164,
+    "ast_hash": "ffd82415595e87012f310d39206338f3",
+    "semantic_hash": "ffd82415595e87012f310d39206338f3"
+  },
+  "src/zen/sessionstore/ZenSessionManager.sys.mjs": {
+    "mtime": 1781035391.9020834,
+    "ast_hash": "cc1b3472e6d558c7f90831451b82c7b7",
+    "semantic_hash": "cc1b3472e6d558c7f90831451b82c7b7"
+  },
+  "src/zen/sessionstore/ZenWindowSync.sys.mjs": {
+    "mtime": 1781035391.9023073,
+    "ast_hash": "816286969514626cb954a76e1e016f4d",
+    "semantic_hash": "816286969514626cb954a76e1e016f4d"
+  },
+  "src/zen/share/share.schema.json": {
+    "mtime": 1781035391.9027808,
+    "ast_hash": "878c1b04d92d484ab918e4680a652fdd",
+    "semantic_hash": "878c1b04d92d484ab918e4680a652fdd"
+  },
+  "src/zen/space-routing/ZenSpaceRoutingDialog.mjs": {
+    "mtime": 1781035391.9030926,
+    "ast_hash": "4c9f6117c0867d091b458f57e73998a8",
+    "semantic_hash": "4c9f6117c0867d091b458f57e73998a8"
+  },
+  "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs": {
+    "mtime": 1781035391.9033306,
+    "ast_hash": "e612ab0cae0be94e84b9fb877b047de6",
+    "semantic_hash": "e612ab0cae0be94e84b9fb877b047de6"
+  },
+  "src/zen/spaces/ZenGradientGenerator.mjs": {
+    "mtime": 1781035391.904139,
+    "ast_hash": "1e0757a300d51eda8f3d0a400e45604c",
+    "semantic_hash": "1e0757a300d51eda8f3d0a400e45604c"
+  },
+  "src/zen/spaces/ZenSpace.mjs": {
+    "mtime": 1781035391.9044106,
+    "ast_hash": "1a369cdf9383496ca05d49fae85b27fc",
+    "semantic_hash": "1a369cdf9383496ca05d49fae85b27fc"
+  },
+  "src/zen/spaces/ZenSpaceBookmarksStorage.js": {
+    "mtime": 1781035391.9045727,
+    "ast_hash": "676b704c349dd59d6cc1cc1b0e365d8d",
+    "semantic_hash": "676b704c349dd59d6cc1cc1b0e365d8d"
+  },
+  "src/zen/spaces/ZenSpaceCreation.mjs": {
+    "mtime": 1781035391.904722,
+    "ast_hash": "9c6a16e0ff7f6c5b4ef1e28a8b378e6d",
+    "semantic_hash": "9c6a16e0ff7f6c5b4ef1e28a8b378e6d"
+  },
+  "src/zen/spaces/ZenSpaceIcons.mjs": {
+    "mtime": 1781035391.904871,
+    "ast_hash": "158c0f5d9f2c1e7f8d189429acbfd570",
+    "semantic_hash": "158c0f5d9f2c1e7f8d189429acbfd570"
+  },
+  "src/zen/spaces/ZenSpaceManager.mjs": {
+    "mtime": 1781035391.9051783,
+    "ast_hash": "6f213f2a17df7cb07840fb8583e27380",
+    "semantic_hash": "6f213f2a17df7cb07840fb8583e27380"
+  },
+  "src/zen/spaces/ZenSpacesSwipe.mjs": {
+    "mtime": 1781035391.9053385,
+    "ast_hash": "cb8d11451cff0a7c77aab070b5d5dbb0",
+    "semantic_hash": "cb8d11451cff0a7c77aab070b5d5dbb0"
+  },
+  "src/zen/split-view/ZenViewSplitter.mjs": {
+    "mtime": 1781035391.906434,
+    "ast_hash": "9b60c82df6fb8fc56b585c216876f87d",
+    "semantic_hash": "9b60c82df6fb8fc56b585c216876f87d"
+  },
+  "src/zen/tabs/ZenEssentialsPromo.mjs": {
+    "mtime": 1781035391.9071567,
+    "ast_hash": "7573527a9887dda8c8069debe7e5e3ea",
+    "semantic_hash": "7573527a9887dda8c8069debe7e5e3ea"
+  },
+  "src/zen/tabs/ZenPinnedTabManager.mjs": {
+    "mtime": 1781035391.9073372,
+    "ast_hash": "1180402f9369128fdedacd5e91ae1f93",
+    "semantic_hash": "1180402f9369128fdedacd5e91ae1f93"
+  },
+  "src/zen/tests/boosts/browser_boost_selector_basic.js": {
+    "mtime": 1781035391.9085321,
+    "ast_hash": "505ad7af6bd955c919f3b6ff0370a151",
+    "semantic_hash": "505ad7af6bd955c919f3b6ff0370a151"
+  },
+  "src/zen/tests/boosts/browser_boost_selector_escaping.js": {
+    "mtime": 1781035391.9086423,
+    "ast_hash": "0e5e4c69fdd835a07b28777178efbb8e",
+    "semantic_hash": "0e5e4c69fdd835a07b28777178efbb8e"
+  },
+  "src/zen/tests/boosts/browser_boost_selector_invalid.js": {
+    "mtime": 1781035391.908749,
+    "ast_hash": "e432a6e3700acf78e7b82e765c4d5eb9",
+    "semantic_hash": "e432a6e3700acf78e7b82e765c4d5eb9"
+  },
+  "src/zen/tests/boosts/browser_boost_selector_nthchild.js": {
+    "mtime": 1781035391.908858,
+    "ast_hash": "fd776a9a39f7307abef1566e5db968fd",
+    "semantic_hash": "fd776a9a39f7307abef1566e5db968fd"
+  },
+  "src/zen/tests/boosts/browser_boosts_animation.js": {
+    "mtime": 1781035391.908972,
+    "ast_hash": "3394ad0e6594b0bebf7fe3525c68017c",
+    "semantic_hash": "3394ad0e6594b0bebf7fe3525c68017c"
+  },
+  "src/zen/tests/boosts/browser_boosts_background.js": {
+    "mtime": 1781035391.909108,
+    "ast_hash": "40d9d868cc2bc01365bbd59288566ff3",
+    "semantic_hash": "40d9d868cc2bc01365bbd59288566ff3"
+  },
+  "src/zen/tests/boosts/browser_boosts_border.js": {
+    "mtime": 1781035391.9092462,
+    "ast_hash": "efb0ed413c71ee19759f6dd401d9f70e",
+    "semantic_hash": "efb0ed413c71ee19759f6dd401d9f70e"
+  },
+  "src/zen/tests/boosts/browser_boosts_gradient.js": {
+    "mtime": 1781035391.9094684,
+    "ast_hash": "feee3f0ce79212216b3b749ccde5bd49",
+    "semantic_hash": "feee3f0ce79212216b3b749ccde5bd49"
+  },
+  "src/zen/tests/boosts/browser_boosts_inline_svg.js": {
+    "mtime": 1781035391.9096022,
+    "ast_hash": "d91130416bd237feb50026f2e3835de0",
+    "semantic_hash": "d91130416bd237feb50026f2e3835de0"
+  },
+  "src/zen/tests/boosts/browser_boosts_input_text.js": {
+    "mtime": 1781035391.9097211,
+    "ast_hash": "7072abae8de93bd3301e28c2a68290bd",
+    "semantic_hash": "7072abae8de93bd3301e28c2a68290bd"
+  },
+  "src/zen/tests/boosts/browser_boosts_invert.js": {
+    "mtime": 1781035391.9098375,
+    "ast_hash": "3e57e5dce02015aadeaf2469fb312b2c",
+    "semantic_hash": "3e57e5dce02015aadeaf2469fb312b2c"
+  },
+  "src/zen/tests/boosts/browser_boosts_outline.js": {
+    "mtime": 1781035391.9099567,
+    "ast_hash": "0590276c869e1a1b865e7e6e0855997b",
+    "semantic_hash": "0590276c869e1a1b865e7e6e0855997b"
+  },
+  "src/zen/tests/boosts/browser_boosts_placeholder.js": {
+    "mtime": 1781035391.9100802,
+    "ast_hash": "fbf946a331b3159716ef6dd9b27743d5",
+    "semantic_hash": "fbf946a331b3159716ef6dd9b27743d5"
+  },
+  "src/zen/tests/boosts/browser_boosts_pseudo_before.js": {
+    "mtime": 1781035391.9101853,
+    "ast_hash": "2288c4b3e8e07a1b93078a039fd69437",
+    "semantic_hash": "2288c4b3e8e07a1b93078a039fd69437"
+  },
+  "src/zen/tests/boosts/browser_boosts_shadow.js": {
+    "mtime": 1781035391.9104018,
+    "ast_hash": "f862c2fd03da209ee7abb254786fffe3",
+    "semantic_hash": "f862c2fd03da209ee7abb254786fffe3"
+  },
+  "src/zen/tests/boosts/browser_boosts_svg_background_image.js": {
+    "mtime": 1781035391.910554,
+    "ast_hash": "a96f247140cb6601447698d5ed7d2b18",
+    "semantic_hash": "a96f247140cb6601447698d5ed7d2b18"
+  },
+  "src/zen/tests/boosts/browser_boosts_svg_image.js": {
+    "mtime": 1781035391.9106572,
+    "ast_hash": "fe3172da67a1cb24fa2c7c1369e13d68",
+    "semantic_hash": "fe3172da67a1cb24fa2c7c1369e13d68"
+  },
+  "src/zen/tests/boosts/browser_boosts_svg_linear_gradient.js": {
+    "mtime": 1781035391.9108815,
+    "ast_hash": "b8fab8c6a7660ffdd01ed9bbfe522455",
+    "semantic_hash": "b8fab8c6a7660ffdd01ed9bbfe522455"
+  },
+  "src/zen/tests/boosts/browser_boosts_svg_use_sprite.js": {
+    "mtime": 1781035391.910987,
+    "ast_hash": "6db14ac3fa282b71bc1b3db6b57684ac",
+    "semantic_hash": "6db14ac3fa282b71bc1b3db6b57684ac"
+  },
+  "src/zen/tests/boosts/browser_boosts_text_color.js": {
+    "mtime": 1781035391.9112144,
+    "ast_hash": "265c7247226842cd8d7c08b46e3905f2",
+    "semantic_hash": "265c7247226842cd8d7c08b46e3905f2"
+  },
+  "src/zen/tests/boosts/head.js": {
+    "mtime": 1781035391.9113464,
+    "ast_hash": "983201e99aaabea245b75f5ae8d6e524",
+    "semantic_hash": "983201e99aaabea245b75f5ae8d6e524"
+  },
+  "src/zen/tests/compact_mode/browser_compact_mode_width.js": {
+    "mtime": 1781035391.9118443,
+    "ast_hash": "23abeb079cf16856b80c707ae146fd61",
+    "semantic_hash": "23abeb079cf16856b80c707ae146fd61"
+  },
+  "src/zen/tests/container_essentials/browser_container_auto_switch.js": {
+    "mtime": 1781035391.9121366,
+    "ast_hash": "3e3003e6692048c3e8549756769305c3",
+    "semantic_hash": "3e3003e6692048c3e8549756769305c3"
+  },
+  "src/zen/tests/container_essentials/browser_container_specific_essentials.js": {
+    "mtime": 1781035391.9122453,
+    "ast_hash": "336d60ab4ae5a8d65b93ef49f9f127a8",
+    "semantic_hash": "336d60ab4ae5a8d65b93ef49f9f127a8"
+  },
+  "src/zen/tests/folders/browser_folder_basic_toggle.js": {
+    "mtime": 1781035391.912536,
+    "ast_hash": "9aad840208545886cddfc000b1471380",
+    "semantic_hash": "9aad840208545886cddfc000b1471380"
+  },
+  "src/zen/tests/folders/browser_folder_create.js": {
+    "mtime": 1781035391.9126365,
+    "ast_hash": "87bcd1291ec5fd36b8db4950ab36a8ee",
+    "semantic_hash": "87bcd1291ec5fd36b8db4950ab36a8ee"
+  },
+  "src/zen/tests/folders/browser_folder_density.js": {
+    "mtime": 1781035391.9127338,
+    "ast_hash": "dfbc313b255dd58c5156cbc98fba3731",
+    "semantic_hash": "dfbc313b255dd58c5156cbc98fba3731"
+  },
+  "src/zen/tests/folders/browser_folder_empty_tab.js": {
+    "mtime": 1781035391.9128313,
+    "ast_hash": "7c7fe06d5dfbe8de6f5fc9a335b7c390",
+    "semantic_hash": "7c7fe06d5dfbe8de6f5fc9a335b7c390"
+  },
+  "src/zen/tests/folders/browser_folder_issue_9885.js": {
+    "mtime": 1781035391.9129326,
+    "ast_hash": "8e8609d86ebeedee66b991cdf46ab226",
+    "semantic_hash": "8e8609d86ebeedee66b991cdf46ab226"
+  },
+  "src/zen/tests/folders/browser_folder_issue_9981.js": {
+    "mtime": 1781035391.9130397,
+    "ast_hash": "4f07d8c414c06a23f0ecb70ebbc87930",
+    "semantic_hash": "4f07d8c414c06a23f0ecb70ebbc87930"
+  },
+  "src/zen/tests/folders/browser_folder_level_checks.js": {
+    "mtime": 1781035391.9131472,
+    "ast_hash": "540fe0b470187bc3ed1c42353cdf860b",
+    "semantic_hash": "540fe0b470187bc3ed1c42353cdf860b"
+  },
+  "src/zen/tests/folders/browser_folder_max_subfolders.js": {
+    "mtime": 1781035391.913256,
+    "ast_hash": "0d059ba360d546f31b0b3e997b2f82ef",
+    "semantic_hash": "0d059ba360d546f31b0b3e997b2f82ef"
+  },
+  "src/zen/tests/folders/browser_folder_multiselected.js": {
+    "mtime": 1781035391.913366,
+    "ast_hash": "b6dfc066126d9bda125f0a4852ba7e85",
+    "semantic_hash": "b6dfc066126d9bda125f0a4852ba7e85"
+  },
+  "src/zen/tests/folders/browser_folder_owner_tabs.js": {
+    "mtime": 1781035391.9134803,
+    "ast_hash": "92c22fd484d1f33c7f442d5276843284",
+    "semantic_hash": "92c22fd484d1f33c7f442d5276843284"
+  },
+  "src/zen/tests/folders/browser_folder_reset_button.js": {
+    "mtime": 1781035391.9137099,
+    "ast_hash": "35e7aab57ec4b335737eb203e80975fe",
+    "semantic_hash": "35e7aab57ec4b335737eb203e80975fe"
+  },
+  "src/zen/tests/folders/browser_folder_subfolder.js": {
+    "mtime": 1781035391.9138215,
+    "ast_hash": "be739a393a04ee9f40ea507a0d4711a9",
+    "semantic_hash": "be739a393a04ee9f40ea507a0d4711a9"
+  },
+  "src/zen/tests/folders/browser_folder_visible_tabs.js": {
+    "mtime": 1781035391.9139287,
+    "ast_hash": "a8ee9b7d850488c2cef45f9bbce30168",
+    "semantic_hash": "a8ee9b7d850488c2cef45f9bbce30168"
+  },
+  "src/zen/tests/folders/head.js": {
+    "mtime": 1781035391.9140544,
+    "ast_hash": "f3731694cf5cee269bebd5b103648c5e",
+    "semantic_hash": "f3731694cf5cee269bebd5b103648c5e"
+  },
+  "src/zen/tests/glance/browser_glance_basic.js": {
+    "mtime": 1781035391.9143486,
+    "ast_hash": "d0c23735681036da9480279f4dc9b3ce",
+    "semantic_hash": "d0c23735681036da9480279f4dc9b3ce"
+  },
+  "src/zen/tests/glance/browser_glance_close.js": {
+    "mtime": 1781035391.9145498,
+    "ast_hash": "7276ff7718aae32109ad87da73a928d5",
+    "semantic_hash": "7276ff7718aae32109ad87da73a928d5"
+  },
+  "src/zen/tests/glance/browser_glance_close_select.js": {
+    "mtime": 1781035391.9146647,
+    "ast_hash": "2564cf222fe200ecee44972a578d243c",
+    "semantic_hash": "2564cf222fe200ecee44972a578d243c"
+  },
+  "src/zen/tests/glance/browser_glance_expand.js": {
+    "mtime": 1781035391.9147685,
+    "ast_hash": "efe7f5d27437d82eaaf0fc00d15dca72",
+    "semantic_hash": "efe7f5d27437d82eaaf0fc00d15dca72"
+  },
+  "src/zen/tests/glance/browser_glance_next_tab.js": {
+    "mtime": 1781035391.9148788,
+    "ast_hash": "ffe7cdd7f57cf69f3aef49be4bd0b2b7",
+    "semantic_hash": "ffe7cdd7f57cf69f3aef49be4bd0b2b7"
+  },
+  "src/zen/tests/glance/browser_glance_prev_tab.js": {
+    "mtime": 1781035391.9149904,
+    "ast_hash": "9349200ef8c9b2d5cbbf177857f7fa3f",
+    "semantic_hash": "9349200ef8c9b2d5cbbf177857f7fa3f"
+  },
+  "src/zen/tests/glance/browser_glance_select_parent.js": {
+    "mtime": 1781035391.9151008,
+    "ast_hash": "176e5cdc601f44c5bfd3d1a9e5cb4caa",
+    "semantic_hash": "176e5cdc601f44c5bfd3d1a9e5cb4caa"
+  },
+  "src/zen/tests/glance/browser_issue_14049.js": {
+    "mtime": 1781035391.9152305,
+    "ast_hash": "071b59f8cb0eb98fb2ab2dba10cb3034",
+    "semantic_hash": "071b59f8cb0eb98fb2ab2dba10cb3034"
+  },
+  "src/zen/tests/glance/head.js": {
+    "mtime": 1781035391.9153514,
+    "ast_hash": "b773c2b45c6664914abb31d6fc588bc7",
+    "semantic_hash": "b773c2b45c6664914abb31d6fc588bc7"
+  },
+  "src/zen/tests/ignorePrefs.json": {
+    "mtime": 1781035391.9154725,
+    "ast_hash": "ee7fa32d550c21e77257adb083a631cc",
+    "semantic_hash": "ee7fa32d550c21e77257adb083a631cc"
+  },
+  "src/zen/tests/live-folders/browser_github_live_folder.js": {
+    "mtime": 1781035391.915828,
+    "ast_hash": "5de575056f2d92641fc99d46b4e47458",
+    "semantic_hash": "5de575056f2d92641fc99d46b4e47458"
+  },
+  "src/zen/tests/live-folders/browser_live_folder.js": {
+    "mtime": 1781035391.9159482,
+    "ast_hash": "f1981e5cd0a38dcfc8bbbc8e1d2c622d",
+    "semantic_hash": "f1981e5cd0a38dcfc8bbbc8e1d2c622d"
+  },
+  "src/zen/tests/live-folders/browser_rss_live_folder.js": {
+    "mtime": 1781035391.916098,
+    "ast_hash": "87137d0c9a850fcbc905811537fe6832",
+    "semantic_hash": "87137d0c9a850fcbc905811537fe6832"
+  },
+  "src/zen/tests/media/browser_media_metadata.js": {
+    "mtime": 1781035391.9168222,
+    "ast_hash": "d56a9371dae6d57f796da8dd184442c2",
+    "semantic_hash": "d56a9371dae6d57f796da8dd184442c2"
+  },
+  "src/zen/tests/media/browser_media_mute.js": {
+    "mtime": 1781035391.9169438,
+    "ast_hash": "3dbc8d06180197e49a6855c4a087e978",
+    "semantic_hash": "3dbc8d06180197e49a6855c4a087e978"
+  },
+  "src/zen/tests/media/browser_media_next_track.js": {
+    "mtime": 1781035391.9170554,
+    "ast_hash": "d8b7ca7e5afa88b9b1ad4c17bcd62600",
+    "semantic_hash": "d8b7ca7e5afa88b9b1ad4c17bcd62600"
+  },
+  "src/zen/tests/media/browser_media_shows_on_tab_switch.js": {
+    "mtime": 1781035391.9171712,
+    "ast_hash": "6861e56bc049e259a5bdd3d4991df277",
+    "semantic_hash": "6861e56bc049e259a5bdd3d4991df277"
+  },
+  "src/zen/tests/media/head.js": {
+    "mtime": 1781035391.9172776,
+    "ast_hash": "b358b2374ad5a0a7c91ce6d05a07d952",
+    "semantic_hash": "b358b2374ad5a0a7c91ce6d05a07d952"
+  },
+  "src/zen/tests/mochitests/readermode/browser_bug1124271_readerModePinnedTab.js": {
+    "mtime": 1781035391.917888,
+    "ast_hash": "4aa6193ba7771e8cf9a24e88676ef6f5",
+    "semantic_hash": "4aa6193ba7771e8cf9a24e88676ef6f5"
+  },
+  "src/zen/tests/mochitests/readermode/browser_bug1453818_samesite_cookie.js": {
+    "mtime": 1781035391.9180167,
+    "ast_hash": "f10d5c43959fba5d8387fe6960c5958e",
+    "semantic_hash": "f10d5c43959fba5d8387fe6960c5958e"
+  },
+  "src/zen/tests/mochitests/readermode/browser_bug1780350_readerModeSaveScroll.js": {
+    "mtime": 1781035391.9181771,
+    "ast_hash": "99654bdaa2a719708a1e306b97ab3d6b",
+    "semantic_hash": "99654bdaa2a719708a1e306b97ab3d6b"
+  },
+  "src/zen/tests/mochitests/readermode/browser_drag_url_readerMode.js": {
+    "mtime": 1781035391.9183173,
+    "ast_hash": "8a1da6c5da90ebe801177b30a6e71751",
+    "semantic_hash": "8a1da6c5da90ebe801177b30a6e71751"
+  },
+  "src/zen/tests/mochitests/readermode/browser_localfile_readerMode.js": {
+    "mtime": 1781035391.9184387,
+    "ast_hash": "74e77271aeafebaef623cf99ca4f1f0e",
+    "semantic_hash": "74e77271aeafebaef623cf99ca4f1f0e"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode.js": {
+    "mtime": 1781035391.9185812,
+    "ast_hash": "b65155e6c780991595a0502a6f8cc557",
+    "semantic_hash": "b65155e6c780991595a0502a6f8cc557"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_bc_reuse.js": {
+    "mtime": 1781035391.9186866,
+    "ast_hash": "9a6e53a6e6423f52145b2aa316ff1b53",
+    "semantic_hash": "9a6e53a6e6423f52145b2aa316ff1b53"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_cached.js": {
+    "mtime": 1781035391.9188068,
+    "ast_hash": "17e92a35558da5e5805e7ee896e2d736",
+    "semantic_hash": "17e92a35558da5e5805e7ee896e2d736"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_colorSchemePref.js": {
+    "mtime": 1781035391.918951,
+    "ast_hash": "df13628f479bdd70eb02c82bdad0c835",
+    "semantic_hash": "df13628f479bdd70eb02c82bdad0c835"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_customColorScheme.js": {
+    "mtime": 1781035391.9190845,
+    "ast_hash": "664df12f3153f45c86205a7cddfa96df",
+    "semantic_hash": "664df12f3153f45c86205a7cddfa96df"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_hidden_nodes.js": {
+    "mtime": 1781035391.919204,
+    "ast_hash": "ca93afde07d54a3cb3de463196399d5e",
+    "semantic_hash": "ca93afde07d54a3cb3de463196399d5e"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_menu.js": {
+    "mtime": 1781035391.9193304,
+    "ast_hash": "344b6abddd69d4078f736f9955aa91de",
+    "semantic_hash": "344b6abddd69d4078f736f9955aa91de"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_readingTime.js": {
+    "mtime": 1781035391.9194603,
+    "ast_hash": "7428c1d18871a291b2a43c3dd4b2fe7d",
+    "semantic_hash": "7428c1d18871a291b2a43c3dd4b2fe7d"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_refresh.js": {
+    "mtime": 1781035391.9195743,
+    "ast_hash": "dcfa670310596006b13bed7e17218c67",
+    "semantic_hash": "dcfa670310596006b13bed7e17218c67"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_remoteType.js": {
+    "mtime": 1781035391.9196994,
+    "ast_hash": "8d1a54b402a5db39e3ab47d024d34c58",
+    "semantic_hash": "8d1a54b402a5db39e3ab47d024d34c58"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_samesite_cookie_redirect.js": {
+    "mtime": 1781035391.919831,
+    "ast_hash": "b9bc4dfdb3353aeb4416cc18eb57868c",
+    "semantic_hash": "b9bc4dfdb3353aeb4416cc18eb57868c"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_tabnavigation.js": {
+    "mtime": 1781035391.9199507,
+    "ast_hash": "e56bf1586fe3c258a283596a56880fa6",
+    "semantic_hash": "e56bf1586fe3c258a283596a56880fa6"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_textLayoutPref.js": {
+    "mtime": 1781035391.9200823,
+    "ast_hash": "3e66b8e42ea4518d2677cf99f30af0b2",
+    "semantic_hash": "3e66b8e42ea4518d2677cf99f30af0b2"
+  },
+  "src/zen/tests/mochitests/readermode/browser_readerMode_with_anchor.js": {
+    "mtime": 1781035391.9201853,
+    "ast_hash": "417d12f77046f8e1b71636b21fd9e843",
+    "semantic_hash": "417d12f77046f8e1b71636b21fd9e843"
+  },
+  "src/zen/tests/mochitests/readermode/head.js": {
+    "mtime": 1781035391.920416,
+    "ast_hash": "a848b4a92f09ccafffc24cacddc33d24",
+    "semantic_hash": "a848b4a92f09ccafffc24cacddc33d24"
+  },
+  "src/zen/tests/mochitests/safebrowsing/browser_bug400731.js": {
+    "mtime": 1781035391.923169,
+    "ast_hash": "04f209827e9b8b86b48d82301f1801d1",
+    "semantic_hash": "04f209827e9b8b86b48d82301f1801d1"
+  },
+  "src/zen/tests/mochitests/safebrowsing/browser_bug415846.js": {
+    "mtime": 1781035391.9232757,
+    "ast_hash": "77478f33a7590582cce246775483c017",
+    "semantic_hash": "77478f33a7590582cce246775483c017"
+  },
+  "src/zen/tests/mochitests/safebrowsing/browser_mixedcontent_aboutblocked.js": {
+    "mtime": 1781035391.9233916,
+    "ast_hash": "9f7c7d9a5cb7c1f3479ec1de9aecbfc7",
+    "semantic_hash": "9f7c7d9a5cb7c1f3479ec1de9aecbfc7"
+  },
+  "src/zen/tests/mochitests/safebrowsing/browser_whitelisted.js": {
+    "mtime": 1781035391.9235046,
+    "ast_hash": "4afabac2bb32578d82b8e41bc91ddd1a",
+    "semantic_hash": "4afabac2bb32578d82b8e41bc91ddd1a"
+  },
+  "src/zen/tests/mochitests/safebrowsing/head.js": {
+    "mtime": 1781035391.9237075,
+    "ast_hash": "cef2c1be449be5baa46adbc32f1888e6",
+    "semantic_hash": "cef2c1be449be5baa46adbc32f1888e6"
+  },
+  "src/zen/tests/mochitests/shell/browser_1119088.js": {
+    "mtime": 1781035391.9240417,
+    "ast_hash": "22f9571c9b449e39aa191ad152948ac2",
+    "semantic_hash": "22f9571c9b449e39aa191ad152948ac2"
+  },
+  "src/zen/tests/mochitests/shell/browser_420786.js": {
+    "mtime": 1781035391.924166,
+    "ast_hash": "7ed26b3c0a289a5a6c9746e8eaa937f1",
+    "semantic_hash": "7ed26b3c0a289a5a6c9746e8eaa937f1"
+  },
+  "src/zen/tests/mochitests/shell/browser_633221.js": {
+    "mtime": 1781035391.9242778,
+    "ast_hash": "e58a33cbde9d730dc2798ea4325acf56",
+    "semantic_hash": "e58a33cbde9d730dc2798ea4325acf56"
+  },
+  "src/zen/tests/mochitests/shell/browser_createWindowsShortcut.js": {
+    "mtime": 1781035391.9244118,
+    "ast_hash": "f08093c31eca1d87f5061eb2485ff2b5",
+    "semantic_hash": "f08093c31eca1d87f5061eb2485ff2b5"
+  },
+  "src/zen/tests/mochitests/shell/browser_doesAppNeedPin.js": {
+    "mtime": 1781035391.9245272,
+    "ast_hash": "854b1368aa58a47eaccc6f97aecb59b7",
+    "semantic_hash": "854b1368aa58a47eaccc6f97aecb59b7"
+  },
+  "src/zen/tests/mochitests/shell/browser_headless_screenshot_1.js": {
+    "mtime": 1781035391.9246428,
+    "ast_hash": "6caaa7908c37644c3209139dff0f5507",
+    "semantic_hash": "6caaa7908c37644c3209139dff0f5507"
+  },
+  "src/zen/tests/mochitests/shell/browser_headless_screenshot_2.js": {
+    "mtime": 1781035391.9247587,
+    "ast_hash": "a8d6382dd66b8abf56a4e06b082d0a59",
+    "semantic_hash": "a8d6382dd66b8abf56a4e06b082d0a59"
+  },
+  "src/zen/tests/mochitests/shell/browser_headless_screenshot_3.js": {
+    "mtime": 1781035391.9248796,
+    "ast_hash": "5d2ef6da48668f087e588ef6b4dcb34f",
+    "semantic_hash": "5d2ef6da48668f087e588ef6b4dcb34f"
+  },
+  "src/zen/tests/mochitests/shell/browser_headless_screenshot_4.js": {
+    "mtime": 1781035391.9249935,
+    "ast_hash": "e82df61a872e150e2e859ed608acaf54",
+    "semantic_hash": "e82df61a872e150e2e859ed608acaf54"
+  },
+  "src/zen/tests/mochitests/shell/browser_headless_screenshot_cross_origin.js": {
+    "mtime": 1781035391.9251175,
+    "ast_hash": "b71e24d6c93eebba571d813dd3b6a8fc",
+    "semantic_hash": "b71e24d6c93eebba571d813dd3b6a8fc"
+  },
+  "src/zen/tests/mochitests/shell/browser_headless_screenshot_redirect.js": {
+    "mtime": 1781035391.925245,
+    "ast_hash": "fed17f9cf45623a3d6c2ef8ec1a8018f",
+    "semantic_hash": "fed17f9cf45623a3d6c2ef8ec1a8018f"
+  },
+  "src/zen/tests/mochitests/shell/browser_processAUMID.js": {
+    "mtime": 1781035391.9253638,
+    "ast_hash": "6d9f9b45dde35e06e85ad8aad92d5f2c",
+    "semantic_hash": "6d9f9b45dde35e06e85ad8aad92d5f2c"
+  },
+  "src/zen/tests/mochitests/shell/browser_setDefaultBrowser.js": {
+    "mtime": 1781035391.9255028,
+    "ast_hash": "71432396bf84ff0663c719909b2ac0ac",
+    "semantic_hash": "71432396bf84ff0663c719909b2ac0ac"
+  },
+  "src/zen/tests/mochitests/shell/browser_setDefaultPDFHandler.js": {
+    "mtime": 1781035391.9257498,
+    "ast_hash": "3bbbe044f876806f5db3cf28c86a8155",
+    "semantic_hash": "3bbbe044f876806f5db3cf28c86a8155"
+  },
+  "src/zen/tests/mochitests/shell/browser_setDesktopBackgroundPreview.js": {
+    "mtime": 1781035391.9258728,
+    "ast_hash": "9ad6d57d0285304f71dd5ba93d7389dc",
+    "semantic_hash": "9ad6d57d0285304f71dd5ba93d7389dc"
+  },
+  "src/zen/tests/mochitests/shell/gtest/LimitedAccessFeatureTests.cpp": {
+    "mtime": 1781035391.9260802,
+    "ast_hash": "9087adf19e8b3ff57f2051fbaecb5d62",
+    "semantic_hash": "9087adf19e8b3ff57f2051fbaecb5d62"
+  },
+  "src/zen/tests/mochitests/shell/gtest/SetDefaultBrowserButtonTests.cpp": {
+    "mtime": 1781035391.9262443,
+    "ast_hash": "b4c62931715a760a9a80167c041c52b3",
+    "semantic_hash": "b4c62931715a760a9a80167c041c52b3"
+  },
+  "src/zen/tests/mochitests/shell/gtest/ShellLinkTests.cpp": {
+    "mtime": 1781035391.9266627,
+    "ast_hash": "a00c7aa266c1a11c71fc92d19823f1b0",
+    "semantic_hash": "a00c7aa266c1a11c71fc92d19823f1b0"
+  },
+  "src/zen/tests/mochitests/shell/head.js": {
+    "mtime": 1781035391.9269316,
+    "ast_hash": "b8be0ad0d77f579b0097f3edf4b25945",
+    "semantic_hash": "b8be0ad0d77f579b0097f3edf4b25945"
+  },
+  "src/zen/tests/mochitests/shell/mac_desktop_image.py": {
+    "mtime": 1781035391.9276328,
+    "ast_hash": "4e3331cb30e14095555aa92dd632ef20",
+    "semantic_hash": "4e3331cb30e14095555aa92dd632ef20"
+  },
+  "src/zen/tests/mochitests/shell/unit/test_linuxDesktopEntry.js": {
+    "mtime": 1781035391.9279406,
+    "ast_hash": "45c2d24edef73bf875724d41b75f02c6",
+    "semantic_hash": "45c2d24edef73bf875724d41b75f02c6"
+  },
+  "src/zen/tests/mochitests/shell/unit/test_macOS_showSecurityPreferences.js": {
+    "mtime": 1781035391.9280574,
+    "ast_hash": "452cba7d9ad2c11d06d0147a1933f1dc",
+    "semantic_hash": "452cba7d9ad2c11d06d0147a1933f1dc"
+  },
+  "src/zen/tests/mochitests/shell/unit/test_secondaryTileJs.js": {
+    "mtime": 1781035391.928165,
+    "ast_hash": "da8fe108dac67d97d20ece850c6abfe0",
+    "semantic_hash": "da8fe108dac67d97d20ece850c6abfe0"
+  },
+  "src/zen/tests/mochitests/shell/unit/test_writeShortcutIcon.js": {
+    "mtime": 1781035391.9282756,
+    "ast_hash": "77143c9e0c0c4aa3e43c3ed1917dd13d",
+    "semantic_hash": "77143c9e0c0c4aa3e43c3ed1917dd13d"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_destroy_iframe.js": {
+    "mtime": 1781035391.9361115,
+    "ast_hash": "8c51cbbee6b3e7777d76665f54b67bb8",
+    "semantic_hash": "8c51cbbee6b3e7777d76665f54b67bb8"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_mediaPlayback.js": {
+    "mtime": 1781035391.9362242,
+    "ast_hash": "9fed8852d256484fcdc20c5d6fa13e29",
+    "semantic_hash": "9fed8852d256484fcdc20c5d6fa13e29"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_mediaPlayback_mute.js": {
+    "mtime": 1781035391.936347,
+    "ast_hash": "90d8b9de4aa6de0da4593c5ddb8cc4c2",
+    "semantic_hash": "90d8b9de4aa6de0da4593c5ddb8cc4c2"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_mediaplayback_audibility_change.js": {
+    "mtime": 1781035391.9369094,
+    "ast_hash": "60ce6c62cd501aea3d1f1f4f6dc57157",
+    "semantic_hash": "60ce6c62cd501aea3d1f1f4f6dc57157"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_mute.js": {
+    "mtime": 1781035391.9370325,
+    "ast_hash": "44d3a0ee53aa6e129db70acbd92c9d98",
+    "semantic_hash": "44d3a0ee53aa6e129db70acbd92c9d98"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_mute2.js": {
+    "mtime": 1781035391.9371517,
+    "ast_hash": "4cb9a8921834152a62a9aa4c471bcb32",
+    "semantic_hash": "4cb9a8921834152a62a9aa4c471bcb32"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_mute_webAudio.js": {
+    "mtime": 1781035391.9372747,
+    "ast_hash": "3a4738fd1869821e7cfad106bf2ba616",
+    "semantic_hash": "3a4738fd1869821e7cfad106bf2ba616"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_sound_indicator_silent_video.js": {
+    "mtime": 1781035391.937405,
+    "ast_hash": "73ab263dccd24cd52ec33457f53b1e90",
+    "semantic_hash": "73ab263dccd24cd52ec33457f53b1e90"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_webAudio_hideSoundPlayingIcon.js": {
+    "mtime": 1781035391.937527,
+    "ast_hash": "b83348ed57791bfd76d76d36035d8bce",
+    "semantic_hash": "b83348ed57791bfd76d76d36035d8bce"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_webAudio_silentData.js": {
+    "mtime": 1781035391.9376447,
+    "ast_hash": "cd6db3ef850a53a9fc45346d62aa0413",
+    "semantic_hash": "cd6db3ef850a53a9fc45346d62aa0413"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/browser_webaudio_audibility_change.js": {
+    "mtime": 1781035391.9378092,
+    "ast_hash": "84bf4a229eacf142ec0c3f0fae7729c2",
+    "semantic_hash": "84bf4a229eacf142ec0c3f0fae7729c2"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/head.js": {
+    "mtime": 1781035391.940544,
+    "ast_hash": "6601071cd6c6774756fc577cca619138",
+    "semantic_hash": "6601071cd6c6774756fc577cca619138"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_bug329212.js": {
+    "mtime": 1781035391.9423258,
+    "ast_hash": "3abd6352626be062ba3e1c6936d1cbf7",
+    "semantic_hash": "3abd6352626be062ba3e1c6936d1cbf7"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_bug331772_xul_tooltiptext_in_html.js": {
+    "mtime": 1781035391.9424489,
+    "ast_hash": "63c66efe7bb07b97d5e3bcc128f43ebf",
+    "semantic_hash": "63c66efe7bb07b97d5e3bcc128f43ebf"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_bug561623.js": {
+    "mtime": 1781035391.942576,
+    "ast_hash": "9eb04d771d01290e5b235e26867fccf7",
+    "semantic_hash": "9eb04d771d01290e5b235e26867fccf7"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_bug581947.js": {
+    "mtime": 1781035391.942685,
+    "ast_hash": "322626bcfaa3ac5a6ae1d91f32b65e2c",
+    "semantic_hash": "322626bcfaa3ac5a6ae1d91f32b65e2c"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_input_file_tooltips.js": {
+    "mtime": 1781035391.9428263,
+    "ast_hash": "ca478dc039b001c5ad22da4a668f107f",
+    "semantic_hash": "ca478dc039b001c5ad22da4a668f107f"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_nac_tooltip.js": {
+    "mtime": 1781035391.9429674,
+    "ast_hash": "0301d86e28383ee6e314b86f400d589e",
+    "semantic_hash": "0301d86e28383ee6e314b86f400d589e"
+  },
+  "src/zen/tests/mochitests/tooltiptext/browser_shadow_dom_tooltip.js": {
+    "mtime": 1781035391.943125,
+    "ast_hash": "60685f5b2aa8e9f873f9ee64e4312b69",
+    "semantic_hash": "60685f5b2aa8e9f873f9ee64e4312b69"
+  },
+  "src/zen/tests/pinned/browser_issue_8726.js": {
+    "mtime": 1781035391.943852,
+    "ast_hash": "01e7d54a55855d1b0db6f5a90d6dd730",
+    "semantic_hash": "01e7d54a55855d1b0db6f5a90d6dd730"
+  },
+  "src/zen/tests/pinned/browser_pinned_changed.js": {
+    "mtime": 1781035391.9439766,
+    "ast_hash": "ddf65b686fc6d585b7daeb6bf813db95",
+    "semantic_hash": "ddf65b686fc6d585b7daeb6bf813db95"
+  },
+  "src/zen/tests/pinned/browser_pinned_close.js": {
+    "mtime": 1781035391.9440985,
+    "ast_hash": "8f3cf5b0520ed93ab06b73efff50e6ba",
+    "semantic_hash": "8f3cf5b0520ed93ab06b73efff50e6ba"
+  },
+  "src/zen/tests/pinned/browser_pinned_created.js": {
+    "mtime": 1781035391.944225,
+    "ast_hash": "dbf6a9e60affd9766380a1550010abbd",
+    "semantic_hash": "dbf6a9e60affd9766380a1550010abbd"
+  },
+  "src/zen/tests/pinned/browser_pinned_nounload_reset.js": {
+    "mtime": 1781035391.9443495,
+    "ast_hash": "1571923f2a0870e7b293b459de70c020",
+    "semantic_hash": "1571923f2a0870e7b293b459de70c020"
+  },
+  "src/zen/tests/pinned/browser_pinned_reset_button.js": {
+    "mtime": 1781035391.9446402,
+    "ast_hash": "629b5f9a6f5cdeedeab470a75117935b",
+    "semantic_hash": "629b5f9a6f5cdeedeab470a75117935b"
+  },
+  "src/zen/tests/pinned/browser_pinned_reset_noswitch.js": {
+    "mtime": 1781035391.9449267,
+    "ast_hash": "0891639c641050231bbc5d0ba1c68dcc",
+    "semantic_hash": "0891639c641050231bbc5d0ba1c68dcc"
+  },
+  "src/zen/tests/pinned/browser_pinned_switch.js": {
+    "mtime": 1781035391.9450684,
+    "ast_hash": "324bdcb9241f4971947ee98d04bb0e61",
+    "semantic_hash": "324bdcb9241f4971947ee98d04bb0e61"
+  },
+  "src/zen/tests/pinned/browser_pinned_to_essential.js": {
+    "mtime": 1781035391.9452112,
+    "ast_hash": "332da4226d4f68b5a866b044e55e59c8",
+    "semantic_hash": "332da4226d4f68b5a866b044e55e59c8"
+  },
+  "src/zen/tests/pinned/browser_pinned_unload_changed.js": {
+    "mtime": 1781035391.9453354,
+    "ast_hash": "8797ab0016c10e4e9e7f365c3f9ab278",
+    "semantic_hash": "8797ab0016c10e4e9e7f365c3f9ab278"
+  },
+  "src/zen/tests/pinned/browser_pinned_unload_noreset.js": {
+    "mtime": 1781035391.9454515,
+    "ast_hash": "73b3c14c991b813ea787a5dc9f29462a",
+    "semantic_hash": "73b3c14c991b813ea787a5dc9f29462a"
+  },
+  "src/zen/tests/popover/browser_popover_height_constraint.js": {
+    "mtime": 1781035391.945796,
+    "ast_hash": "2fe1f32ac79e6c282463ce77ef22402b",
+    "semantic_hash": "2fe1f32ac79e6c282463ce77ef22402b"
+  },
+  "src/zen/tests/site_control/browser_site_control_header_buttons.js": {
+    "mtime": 1781035391.9461346,
+    "ast_hash": "d108663b5bf8c83355e0d5a06ff59e0c",
+    "semantic_hash": "d108663b5bf8c83355e0d5a06ff59e0c"
+  },
+  "src/zen/tests/site_control/browser_site_control_manage_addons.js": {
+    "mtime": 1781035391.9462726,
+    "ast_hash": "f15623c26a74e65b2491e31b98e61526",
+    "semantic_hash": "f15623c26a74e65b2491e31b98e61526"
+  },
+  "src/zen/tests/site_control/browser_site_control_shows_installed_addons.js": {
+    "mtime": 1781035391.9463987,
+    "ast_hash": "6ca28e15c6d8cb26c5d6e26903bea5f5",
+    "semantic_hash": "6ca28e15c6d8cb26c5d6e26903bea5f5"
+  },
+  "src/zen/tests/site_control/browser_site_data_panel_opens.js": {
+    "mtime": 1781035391.9465153,
+    "ast_hash": "723977df66a2178a4abbd4f710dac818",
+    "semantic_hash": "723977df66a2178a4abbd4f710dac818"
+  },
+  "src/zen/tests/site_control/browser_site_data_permission_toggle.js": {
+    "mtime": 1781035391.9466398,
+    "ast_hash": "43a12737657842f4a2bdeb0f622fde81",
+    "semantic_hash": "43a12737657842f4a2bdeb0f622fde81"
+  },
+  "src/zen/tests/site_control/browser_site_data_security_scheme.js": {
+    "mtime": 1781035391.9467902,
+    "ast_hash": "c73e166c75a66905b11cd46f2f0d2005",
+    "semantic_hash": "c73e166c75a66905b11cd46f2f0d2005"
+  },
+  "src/zen/tests/site_control/head.js": {
+    "mtime": 1781035391.9469144,
+    "ast_hash": "e3451a582e7146d3bfd45b31a66e2463",
+    "semantic_hash": "e3451a582e7146d3bfd45b31a66e2463"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_crud.js": {
+    "mtime": 1781035391.9472446,
+    "ast_hash": "00f463f6bd74d5bd4ca753d2910a51e2",
+    "semantic_hash": "00f463f6bd74d5bd4ca753d2910a51e2"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_dialog.js": {
+    "mtime": 1781035391.9474905,
+    "ast_hash": "4908779344fa4c94fad26624c6ba4636",
+    "semantic_hash": "4908779344fa4c94fad26624c6ba4636"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_fuzz.js": {
+    "mtime": 1781035391.9476514,
+    "ast_hash": "73d3cf9fd3a8f5a706c584e21de12757",
+    "semantic_hash": "73d3cf9fd3a8f5a706c584e21de12757"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_on_add_tab.js": {
+    "mtime": 1781035391.9478195,
+    "ast_hash": "cee998203733c7abb4b85c33fa9d03be",
+    "semantic_hash": "cee998203733c7abb4b85c33fa9d03be"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_redirect_navigation.js": {
+    "mtime": 1781035391.9479446,
+    "ast_hash": "5c26dab30a3a55b7730a7ffe4da8deb7",
+    "semantic_hash": "5c26dab30a3a55b7730a7ffe4da8deb7"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_route_matching.js": {
+    "mtime": 1781035391.9480684,
+    "ast_hash": "6475f8ccc251b4cb3809befbd16bd60d",
+    "semantic_hash": "6475f8ccc251b4cb3809befbd16bd60d"
+  },
+  "src/zen/tests/space_routing/browser_space_routing_route_uri.js": {
+    "mtime": 1781035391.9481893,
+    "ast_hash": "b68b29656d53e557a2484b3c9ee3597b",
+    "semantic_hash": "b68b29656d53e557a2484b3c9ee3597b"
+  },
+  "src/zen/tests/space_routing/head.js": {
+    "mtime": 1781035391.9483218,
+    "ast_hash": "f953007fe9911e4b068a35869ae07352",
+    "semantic_hash": "f953007fe9911e4b068a35869ae07352"
+  },
+  "src/zen/tests/spaces/browser_basic_workspaces.js": {
+    "mtime": 1781035391.948621,
+    "ast_hash": "316dea9b98be2ddd4527e8b3c973a13d",
+    "semantic_hash": "316dea9b98be2ddd4527e8b3c973a13d"
+  },
+  "src/zen/tests/spaces/browser_change_to_empty.js": {
+    "mtime": 1781035391.9487417,
+    "ast_hash": "784400c4deaabce88dfd46b78dc5fb32",
+    "semantic_hash": "784400c4deaabce88dfd46b78dc5fb32"
+  },
+  "src/zen/tests/spaces/browser_double_click_newtab.js": {
+    "mtime": 1781035391.9488783,
+    "ast_hash": "54d6db0f5fc5d16b025085cf00e871a5",
+    "semantic_hash": "54d6db0f5fc5d16b025085cf00e871a5"
+  },
+  "src/zen/tests/spaces/browser_issue_10455.js": {
+    "mtime": 1781035391.9489954,
+    "ast_hash": "6beadcd865ebac6fef7af797bf640a66",
+    "semantic_hash": "6beadcd865ebac6fef7af797bf640a66"
+  },
+  "src/zen/tests/spaces/browser_issue_12112.js": {
+    "mtime": 1781035391.9491215,
+    "ast_hash": "d55d085789612402af1345ef24f5f57d",
+    "semantic_hash": "d55d085789612402af1345ef24f5f57d"
+  },
+  "src/zen/tests/spaces/browser_issue_8699.js": {
+    "mtime": 1781035391.9492426,
+    "ast_hash": "710b27e384ac05a68c949c76e9e48193",
+    "semantic_hash": "710b27e384ac05a68c949c76e9e48193"
+  },
+  "src/zen/tests/spaces/browser_issue_9900.js": {
+    "mtime": 1781035391.9494576,
+    "ast_hash": "5157046fe38b1587f80064231ecaabe0",
+    "semantic_hash": "5157046fe38b1587f80064231ecaabe0"
+  },
+  "src/zen/tests/spaces/browser_overflow_scrollbox.js": {
+    "mtime": 1781035391.9495895,
+    "ast_hash": "0202eea2a5f087973f719abd3bc0d935",
+    "semantic_hash": "0202eea2a5f087973f719abd3bc0d935"
+  },
+  "src/zen/tests/spaces/browser_private_mode.js": {
+    "mtime": 1781035391.9497108,
+    "ast_hash": "a857275341de36078a4deeabf6f99be9",
+    "semantic_hash": "a857275341de36078a4deeabf6f99be9"
+  },
+  "src/zen/tests/spaces/browser_private_mode_startup.js": {
+    "mtime": 1781035391.949847,
+    "ast_hash": "f027c86ea47247022df1b64f57718717",
+    "semantic_hash": "f027c86ea47247022df1b64f57718717"
+  },
+  "src/zen/tests/spaces/browser_select_tab_switches_space.js": {
+    "mtime": 1781035391.9499667,
+    "ast_hash": "ca6875c8c1246314efc0ffb20a382e7b",
+    "semantic_hash": "ca6875c8c1246314efc0ffb20a382e7b"
+  },
+  "src/zen/tests/spaces/browser_unload_all_other_spaces.js": {
+    "mtime": 1781035391.9501073,
+    "ast_hash": "48d94550d07de58016e3952ac0825e28",
+    "semantic_hash": "48d94550d07de58016e3952ac0825e28"
+  },
+  "src/zen/tests/spaces/browser_workspace_bookmarks.js": {
+    "mtime": 1781035391.9502466,
+    "ast_hash": "9b0c284d09a4d683772afe71809f9104",
+    "semantic_hash": "9b0c284d09a4d683772afe71809f9104"
+  },
+  "src/zen/tests/spaces/head.js": {
+    "mtime": 1781035391.9504094,
+    "ast_hash": "ab5748385b616b88231ea768a304eb8c",
+    "semantic_hash": "ab5748385b616b88231ea768a304eb8c"
+  },
+  "src/zen/tests/split_view/browser_basic_split_view.js": {
+    "mtime": 1781035391.9507284,
+    "ast_hash": "d8597bdfe289045d9dd8a84e708646ea",
+    "semantic_hash": "d8597bdfe289045d9dd8a84e708646ea"
+  },
+  "src/zen/tests/split_view/browser_split_browser_duplication.js": {
+    "mtime": 1781035391.950876,
+    "ast_hash": "da7ad37e400b2d4057a48659c9d3dfa5",
+    "semantic_hash": "da7ad37e400b2d4057a48659c9d3dfa5"
+  },
+  "src/zen/tests/split_view/browser_split_groups.js": {
+    "mtime": 1781035391.951097,
+    "ast_hash": "12740281340a34b2e8e36b8e9fdd0bb8",
+    "semantic_hash": "12740281340a34b2e8e36b8e9fdd0bb8"
+  },
+  "src/zen/tests/split_view/browser_split_inset_checks.js": {
+    "mtime": 1781035391.9512086,
+    "ast_hash": "9ece83db66f440187d00f0839fb49bc6",
+    "semantic_hash": "9ece83db66f440187d00f0839fb49bc6"
+  },
+  "src/zen/tests/split_view/browser_split_view_empty.js": {
+    "mtime": 1781035391.951317,
+    "ast_hash": "dc37c6e2c1840a97c3c356831ab71995",
+    "semantic_hash": "dc37c6e2c1840a97c3c356831ab71995"
+  },
+  "src/zen/tests/split_view/browser_split_view_with_folders.js": {
+    "mtime": 1781035391.9514334,
+    "ast_hash": "7310fba5690f40c7e3fc9712fe0db19d",
+    "semantic_hash": "7310fba5690f40c7e3fc9712fe0db19d"
+  },
+  "src/zen/tests/split_view/browser_split_view_with_glance.js": {
+    "mtime": 1781035391.9515364,
+    "ast_hash": "01a6fe9c94b6f764fc82304485067ad6",
+    "semantic_hash": "01a6fe9c94b6f764fc82304485067ad6"
+  },
+  "src/zen/tests/split_view/head.js": {
+    "mtime": 1781035391.9516473,
+    "ast_hash": "0b9b0f5a1399b454a35474daccf26c1b",
+    "semantic_hash": "0b9b0f5a1399b454a35474daccf26c1b"
+  },
+  "src/zen/tests/tabs/browser_drag_drop_vertical.js": {
+    "mtime": 1781035391.951989,
+    "ast_hash": "a935eb137e4630f685f4f07512bee3ed",
+    "semantic_hash": "a935eb137e4630f685f4f07512bee3ed"
+  },
+  "src/zen/tests/tabs/browser_tabs_close_recently.js": {
+    "mtime": 1781035391.9521065,
+    "ast_hash": "25cfe25044debe31f40170d2c0a053aa",
+    "semantic_hash": "25cfe25044debe31f40170d2c0a053aa"
+  },
+  "src/zen/tests/tabs/browser_tabs_cycle_by_attribute.js": {
+    "mtime": 1781035391.9522254,
+    "ast_hash": "5cc488ba317cfb797a4602261590dda1",
+    "semantic_hash": "5cc488ba317cfb797a4602261590dda1"
+  },
+  "src/zen/tests/tabs/browser_tabs_empty_checks.js": {
+    "mtime": 1781035391.9523406,
+    "ast_hash": "96972ab51630a668d9410dc9cd2a2274",
+    "semantic_hash": "96972ab51630a668d9410dc9cd2a2274"
+  },
+  "src/zen/tests/tabs/browser_tabs_fetch_checks.js": {
+    "mtime": 1781035391.9524512,
+    "ast_hash": "d3a5b030c670f9a180ed28f86dd9e7d4",
+    "semantic_hash": "d3a5b030c670f9a180ed28f86dd9e7d4"
+  },
+  "src/zen/tests/tabs/head.js": {
+    "mtime": 1781035391.9525723,
+    "ast_hash": "d6edacdf831462c9a197fa848d7c92d3",
+    "semantic_hash": "d6edacdf831462c9a197fa848d7c92d3"
+  },
+  "src/zen/tests/ub-actions/browser_ub_actions_search.js": {
+    "mtime": 1781035391.9529839,
+    "ast_hash": "113db604384639b1944e04e75d98f875",
+    "semantic_hash": "113db604384639b1944e04e75d98f875"
+  },
+  "src/zen/tests/ub-actions/browser_workspace_restrict_search.js": {
+    "mtime": 1781035391.953124,
+    "ast_hash": "c26038f658ce1595270fa50d9d048ef5",
+    "semantic_hash": "c26038f658ce1595270fa50d9d048ef5"
+  },
+  "src/zen/tests/urlbar/browser_floating_urlbar.js": {
+    "mtime": 1781035391.9534335,
+    "ast_hash": "6d348acd5018cea08893f81cb306092b",
+    "semantic_hash": "6d348acd5018cea08893f81cb306092b"
+  },
+  "src/zen/tests/urlbar/browser_issue_7385.js": {
+    "mtime": 1781035391.9535432,
+    "ast_hash": "34efcd4d93e912b7440629a8e30af6f4",
+    "semantic_hash": "34efcd4d93e912b7440629a8e30af6f4"
+  },
+  "src/zen/tests/urlbar/browser_single_toolbar_blur_revert.js": {
+    "mtime": 1781035391.9536552,
+    "ast_hash": "ac4c76e041b661637e1547cca3d3c1ca",
+    "semantic_hash": "ac4c76e041b661637e1547cca3d3c1ca"
+  },
+  "src/zen/tests/urlbar/head.js": {
+    "mtime": 1781035391.953771,
+    "ast_hash": "cf21c81b8e02daa8313316ba4cff3d1d",
+    "semantic_hash": "cf21c81b8e02daa8313316ba4cff3d1d"
+  },
+  "src/zen/tests/welcome/browser_welcome.js": {
+    "mtime": 1781035391.9540818,
+    "ast_hash": "53718d3d84924d954f608aafdf1e18af",
+    "semantic_hash": "53718d3d84924d954f608aafdf1e18af"
+  },
+  "src/zen/tests/welcome/head.js": {
+    "mtime": 1781035391.9542353,
+    "ast_hash": "5fbb6574b6e8128c4a3d1cbc0263698b",
+    "semantic_hash": "5fbb6574b6e8128c4a3d1cbc0263698b"
+  },
+  "src/zen/tests/window_sync/browser_sync_tab_label.js": {
+    "mtime": 1781035391.9545565,
+    "ast_hash": "9734c7548c32ebbf143c9778cb7aef81",
+    "semantic_hash": "9734c7548c32ebbf143c9778cb7aef81"
+  },
+  "src/zen/tests/window_sync/browser_sync_tab_open.js": {
+    "mtime": 1781035391.954682,
+    "ast_hash": "d972f189d2734ad6453f1d17ad1a0fcf",
+    "semantic_hash": "d972f189d2734ad6453f1d17ad1a0fcf"
+  },
+  "src/zen/tests/window_sync/head.js": {
+    "mtime": 1781035391.95491,
+    "ast_hash": "9f1ea6de59aa2a85c2f4c7939483ec81",
+    "semantic_hash": "9f1ea6de59aa2a85c2f4c7939483ec81"
+  },
+  "src/zen/toolkit/common/ZenCommonUtils.cpp": {
+    "mtime": 1781035391.9551973,
+    "ast_hash": "5c14ad3c1ff9cdac3a6315e2f29e130c",
+    "semantic_hash": "5c14ad3c1ff9cdac3a6315e2f29e130c"
+  },
+  "src/zen/toolkit/common/ZenCommonUtils.h": {
+    "mtime": 1781035391.9554315,
+    "ast_hash": "ea646b88fb5af415e1e1a6d0d7c9906a",
+    "semantic_hash": "ea646b88fb5af415e1e1a6d0d7c9906a"
+  },
+  "src/zen/toolkit/common/ZenShareInternal.h": {
+    "mtime": 1781035391.9555461,
+    "ast_hash": "dd9637f2b1f819ba3bd25f55a3fdf7de",
+    "semantic_hash": "dd9637f2b1f819ba3bd25f55a3fdf7de"
+  },
+  "src/zen/toolkit/common/cocoa/ZenHapticFeedback.mm": {
+    "mtime": 1781035391.9557366,
+    "ast_hash": "b9080f9ef732a596c03ecad8c514d8fe",
+    "semantic_hash": "b9080f9ef732a596c03ecad8c514d8fe"
+  },
+  "src/zen/toolkit/common/cocoa/ZenShareInternal.mm": {
+    "mtime": 1781035391.9558485,
+    "ast_hash": "f71bea51eaa9d717ddc8452c6c08e47e",
+    "semantic_hash": "f71bea51eaa9d717ddc8452c6c08e47e"
+  },
+  "src/zen/toolkit/common/windows/ZenShareInternal.cpp": {
+    "mtime": 1781035391.9565957,
+    "ast_hash": "33641d344d5bf3b23d4b99074322661b",
+    "semantic_hash": "33641d344d5bf3b23d4b99074322661b"
+  },
+  "src/zen/urlbar/ZenSiteDataPanel.sys.mjs": {
+    "mtime": 1781035391.957133,
+    "ast_hash": "20d6ae99557936c7652de43a77334eeb",
+    "semantic_hash": "20d6ae99557936c7652de43a77334eeb"
+  },
+  "src/zen/urlbar/ZenUBActionsProvider.sys.mjs": {
+    "mtime": 1781035391.957302,
+    "ast_hash": "8d6d33de8627ac1e7a8118ce1a3c196b",
+    "semantic_hash": "8d6d33de8627ac1e7a8118ce1a3c196b"
+  },
+  "src/zen/urlbar/ZenUBGlobalActions.sys.mjs": {
+    "mtime": 1781035391.957462,
+    "ast_hash": "3923253d9f46b0ead9daa1ef6006f445",
+    "semantic_hash": "3923253d9f46b0ead9daa1ef6006f445"
+  },
+  "src/zen/urlbar/ZenUBProvider.sys.mjs": {
+    "mtime": 1781035391.9575815,
+    "ast_hash": "5aaab7ebdbd9d42f2c656a10c0d93c62",
+    "semantic_hash": "5aaab7ebdbd9d42f2c656a10c0d93c62"
+  },
+  "src/zen/urlbar/ZenUBResultsLearner.sys.mjs": {
+    "mtime": 1781035391.9577074,
+    "ast_hash": "8cf2c658a2ca88f2e7aea60102549933",
+    "semantic_hash": "8cf2c658a2ca88f2e7aea60102549933"
+  },
+  "src/zen/vendor/motion.min.mjs": {
+    "mtime": 1781035391.95856,
+    "ast_hash": "fcb710cda95cae65d427bed8e077054f",
+    "semantic_hash": "fcb710cda95cae65d427bed8e077054f"
+  },
+  "src/zen/welcome/ZenWelcome.mjs": {
+    "mtime": 1781035391.9587996,
+    "ast_hash": "a3006607d55c327d5012e19a1e95e5f7",
+    "semantic_hash": "a3006607d55c327d5012e19a1e95e5f7"
+  },
+  "src/zen/zen.globals.mjs": {
+    "mtime": 1781035391.9592152,
+    "ast_hash": "c2ac025398aae703ca7d74f3fe780c22",
+    "semantic_hash": "c2ac025398aae703ca7d74f3fe780c22"
+  },
+  "surfer.json": {
+    "mtime": 1781035391.9593499,
+    "ast_hash": "5558186d57b0977415497e390a1170c0",
+    "semantic_hash": "5558186d57b0977415497e390a1170c0"
+  },
+  "svgo.config.js": {
+    "mtime": 1781035391.9594781,
+    "ast_hash": "43a8b833e9fd1d4ee680c5bbbee0364f",
+    "semantic_hash": "43a8b833e9fd1d4ee680c5bbbee0364f"
+  },
+  "tools/eslint-plugin-spidermonkey-js/lib/environments/self-hosted.js": {
+    "mtime": 1781035391.9602826,
+    "ast_hash": "2b11bf030e209974a83e16fa43ff8f25",
+    "semantic_hash": "2b11bf030e209974a83e16fa43ff8f25"
+  },
+  "tools/eslint-plugin-spidermonkey-js/lib/index.js": {
+    "mtime": 1781035391.9603946,
+    "ast_hash": "ed9f1b441bf03be3386ca58db4485048",
+    "semantic_hash": "ed9f1b441bf03be3386ca58db4485048"
+  },
+  "tools/eslint-plugin-spidermonkey-js/lib/processors/self-hosted.js": {
+    "mtime": 1781035391.9605968,
+    "ast_hash": "3731300ff891f33dee6874b915d33c8e",
+    "semantic_hash": "3731300ff891f33dee6874b915d33c8e"
+  },
+  "tools/eslint-plugin-spidermonkey-js/package.json": {
+    "mtime": 1781035391.960962,
+    "ast_hash": "7fe39924c7ac43a537e500c4c3f3ec2f",
+    "semantic_hash": "7fe39924c7ac43a537e500c4c3f3ec2f"
+  },
+  "tools/ffprefs/src/main.rs": {
+    "mtime": 1781035391.9616406,
+    "ast_hash": "b8662076d262d3a47586976038c97cb1",
+    "semantic_hash": "b8662076d262d3a47586976038c97cb1"
+  },
+  "tools/virustotal-checker/src/app.h": {
+    "mtime": 1781035391.9625816,
+    "ast_hash": "2541b2663bb542bd7bc5ef80a580c344",
+    "semantic_hash": "2541b2663bb542bd7bc5ef80a580c344"
+  },
+  "tools/virustotal-checker/src/hasher.cc": {
+    "mtime": 1781035391.962689,
+    "ast_hash": "2ec26235dba45a636f493b573b597048",
+    "semantic_hash": "2ec26235dba45a636f493b573b597048"
+  },
+  "tools/virustotal-checker/src/hasher.h": {
+    "mtime": 1781035391.9627976,
+    "ast_hash": "2f1512db896587725780ab8ad219388a",
+    "semantic_hash": "2f1512db896587725780ab8ad219388a"
+  },
+  "tools/virustotal-checker/src/json.hpp": {
+    "mtime": 1781035391.9644108,
+    "ast_hash": "57678c38c69af31d32a6ae56a9cf9548",
+    "semantic_hash": "57678c38c69af31d32a6ae56a9cf9548"
+  },
+  "tools/virustotal-checker/src/main.cc": {
+    "mtime": 1781035391.9646022,
+    "ast_hash": "05d32576cd64335ccd2edb23a3ca66cd",
+    "semantic_hash": "05d32576cd64335ccd2edb23a3ca66cd"
+  },
+  "tools/virustotal-checker/src/scanner.cc": {
+    "mtime": 1781035391.9647274,
+    "ast_hash": "0f806ef3f0d92e720b69fe3613809620",
+    "semantic_hash": "0f806ef3f0d92e720b69fe3613809620"
+  },
+  "tools/virustotal-checker/src/scanner.h": {
+    "mtime": 1781035391.9648507,
+    "ast_hash": "8809b51ca43d19a196ea920d5a21d469",
+    "semantic_hash": "8809b51ca43d19a196ea920d5a21d469"
+  },
+  "tsconfig.json": {
+    "mtime": 1781035391.965091,
+    "ast_hash": "7d1009d18bfe1a7b2524daf554548401",
+    "semantic_hash": "7d1009d18bfe1a7b2524daf554548401"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/almostSilentAudioTrack.webm": {
+    "mtime": 1781035391.9351013,
+    "ast_hash": "faa499b16550f7e030b2a971a58c6898",
+    "semantic_hash": "faa499b16550f7e030b2a971a58c6898"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/audio.ogg": {
+    "mtime": 1781035391.9354873,
+    "ast_hash": "1f0d1ecdfb5d0a3dcaeef7a6b476361d",
+    "semantic_hash": "1f0d1ecdfb5d0a3dcaeef7a6b476361d"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/audioEndedDuringPlaying.webm": {
+    "mtime": 1781035391.9358656,
+    "ast_hash": "6497920cd9bfd8eaa4c3f38787aadaab",
+    "semantic_hash": "6497920cd9bfd8eaa4c3f38787aadaab"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/gizmo.mp4": {
+    "mtime": 1781035391.940149,
+    "ast_hash": "51a61d009f2c3a524ad73a10d5f40c27",
+    "semantic_hash": "51a61d009f2c3a524ad73a10d5f40c27"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/noaudio.webm": {
+    "mtime": 1781035391.9410887,
+    "ast_hash": "e3526d04de46ea57e9d815369341c905",
+    "semantic_hash": "e3526d04de46ea57e9d815369341c905"
+  },
+  "src/zen/tests/mochitests/tabMediaIndicator/silentAudioTrack.webm": {
+    "mtime": 1781035391.9417827,
+    "ast_hash": "d55dbb85be62e1b62cae5533c6aaad8e",
+    "semantic_hash": "d55dbb85be62e1b62cae5533c6aaad8e"
+  }
+}

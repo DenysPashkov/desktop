@@ -126,9 +126,14 @@ window.gZenCompactModeManager = {
   },
 
   get shouldBeCompact() {
-    return !document.documentElement
-      .getAttribute("chromehidden")
-      ?.includes("toolbar");
+    return (
+      !document.documentElement
+        .getAttribute("chromehidden")
+        ?.includes("toolbar") &&
+      // Compact mode is a vertical tabs feature: the horizontal tabs layout
+      // uses a fixed side rail that cannot be hidden
+      Services.prefs.getBoolPref("zen.tabs.vertical", true)
+    );
   },
 
   set preference(value) {

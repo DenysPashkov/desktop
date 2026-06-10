@@ -109,6 +109,12 @@ zen-key-conflict = Conflicts with { $group } -> { $shortcut }
 pane-zen-theme-title = Theme Settings
 
 zen-vertical-tabs-title = Sidebar and tabs layout
+
+zen-tabs-position-header = Tab bar position
+zen-tabs-position-description = Choose between Zen's vertical tabs and a classic horizontal tab bar at the top of the window.
+zen-tabs-position-horizontal =
+    .label = Use a horizontal tab bar at the top
+
 zen-vertical-tabs-header = Vertical Tabs
 zen-vertical-tabs-description = Manage your tabs in a vertical layout
 zen-vertical-tabs-show-expand-button =

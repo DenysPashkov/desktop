@@ -1254,6 +1254,12 @@ window.gZenVerticalTabsManager = {
     }
     this._isUpdating = true;
     try {
+      // Compact mode cannot hide the fixed side rail used by horizontal
+      // tabs: turn it off when switching to the horizontal layout
+      if (!this._prefsVerticalTabs && gZenCompactModeManager.preference) {
+        gZenCompactModeManager.preference = false;
+      }
+
       this._updateMaxWidth();
 
       if (window.docShell) {
@@ -1267,11 +1273,14 @@ window.gZenVerticalTabsManager = {
       const isCompactMode =
         gZenCompactModeManager.preference && !forCustomizableMode;
       const isVerticalTabs = this._prefsVerticalTabs || forCustomizableMode;
-      const isSidebarExpanded = this._prefsSidebarExpanded || !isVerticalTabs;
+      // Horizontal tabs reuse the collapsed sidebar layout for everything
+      // that is not the tab strip itself
+      const isSidebarExpanded = this._prefsSidebarExpanded && isVerticalTabs;
       const isRightSide = this._prefsRightSide && isVerticalTabs;
       const isSingleToolbar =
-        ((this._prefsUseSingleToolbar && isVerticalTabs && isSidebarExpanded) ||
-          !isVerticalTabs) &&
+        this._prefsUseSingleToolbar &&
+        isVerticalTabs &&
+        isSidebarExpanded &&
         !forCustomizableMode &&
         !this.hidesTabsToolbar;
       const titlebar = document.getElementById("titlebar");
@@ -1289,6 +1298,14 @@ window.gZenVerticalTabsManager = {
         "orient",
         isVerticalTabs ? "vertical" : "horizontal"
       );
+      for (const workspaceScrollbox of document.querySelectorAll(
+        "zen-workspace .workspace-arrowscrollbox"
+      )) {
+        workspaceScrollbox.setAttribute(
+          "orient",
+          isVerticalTabs ? "vertical" : "horizontal"
+        );
+      }
 
       const buttonsTarget = document.getElementById(
         "zen-sidebar-top-buttons-customization-target"
@@ -1348,6 +1365,28 @@ window.gZenVerticalTabsManager = {
         !isCompactMode && isRightSide && this.isWindowsStyledButtons;
       const navBar = document.getElementById("nav-bar");
 
+      // Horizontal tabs mode moves the tab strip above the web content and
+      // the sidebar-only toolbars into the toolbox rail; undo those moves
+      // for any vertical layout (including customize mode).
+      const tabsToolbar = document.getElementById("TabsToolbar");
+      const footButtons = document.getElementById("zen-sidebar-foot-buttons");
+      const mediaControlsToolbar = document.getElementById(
+        "zen-media-controls-toolbar"
+      );
+      if (isVerticalTabs) {
+        if (titlebar.parentNode !== this.navigatorToolbox) {
+          this.navigatorToolbox.append(titlebar);
+        }
+        if (footButtons.parentNode !== tabsToolbar) {
+          tabsToolbar.append(mediaControlsToolbar);
+          tabsToolbar.append(footButtons);
+        }
+      } else {
+        // Collapsed rail: everything except the tab strip lives on the side
+        this.navigatorToolbox.append(mediaControlsToolbar);
+        this.navigatorToolbox.append(footButtons);
+      }
+
       if (isSingleToolbar) {
         this._navbarParent = navBar.parentElement;
         let elements = document.querySelectorAll(
@@ -1404,6 +1443,13 @@ window.gZenVerticalTabsManager = {
         if (!dontRebuildAreas) {
           this.rebuildAreas();
         }
+      }
+
+      // In horizontal tabs mode, the tab strip sits right above the nav bar,
+      // mirroring the classic Firefox layout. The nav bar itself stays in
+      // the same place as in the collapsed sidebar layout.
+      if (!isVerticalTabs) {
+        appContentNavbarContaienr.prepend(titlebar);
       }
 
       if (isCompactMode) {
@@ -1485,6 +1531,16 @@ window.gZenVerticalTabsManager = {
 
       if (shouldHide) {
         appContentNavbarContaienr.append(windowButtons);
+      }
+
+      // In horizontal tabs mode, macOS-like window controls sit at the top
+      // of the collapsed rail, stacked vertically. The attribute scopes the
+      // rail-specific styling to this container only.
+      if (!isVerticalTabs && !this.isWindowsStyledButtons) {
+        windowButtons.setAttribute("zen-rail-window-buttons", "true");
+        this.navigatorToolbox.prepend(windowButtons);
+      } else {
+        windowButtons.removeAttribute("zen-rail-window-buttons");
       }
 
       if (

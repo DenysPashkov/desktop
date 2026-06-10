@@ -1,0 +1,1 @@
+{"nodes": [{"id": "safebrowsing_empty_html", "label": "Safe Browsing Empty Test Page", "file_type": "document", "source_file": "src/zen/tests/mochitests/safebrowsing/empty_file.html", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null}], "edges": [], "hyperedges": []}

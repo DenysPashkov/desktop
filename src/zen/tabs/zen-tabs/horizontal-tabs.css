@@ -1,0 +1,318 @@
+/*
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/.
+ */
+
+/* ==========================================================================
+   Horizontal Tabs Mode (`zen.tabs.vertical` = false)
+
+   Loaded after vertical-tabs.css. The browser uses the collapsed sidebar
+   layout (gZenVerticalTabsManager forces `isSidebarExpanded` off), so the
+   nav bar, window controls and toolbar buttons stay exactly where the
+   "Collapsed Sidebar" layout puts them. The only differences:
+
+     - #titlebar (the tab strip) is moved above the nav bar inside
+       #zen-appcontent-navbar-container and laid out horizontally,
+       mirroring the classic Firefox layout.
+     - The sidebar foot buttons (workspace switcher, create new) and the
+       media controls move into the toolbox, which remains as a collapsed
+       icon rail on the side.
+
+   Everything is guarded behind :root:not([customizing]) because the
+   customize mode always uses the vertical layout (see `forCustomizableMode`
+   in gZenVerticalTabsManager._updateEvent).
+   ========================================================================== */
+
+/* stylelint-disable-next-line media-query-no-invalid */
+@media not -moz-pref("zen.tabs.vertical") {
+  :root:not([customizing]) {
+    --zen-horizontal-tab-height: 36px;
+
+    /* --- Toolbox: a collapsed icon rail holding the foot buttons.
+       Its width comes from the regular collapsed sidebar rules. --- */
+    & #navigator-toolbox {
+      display: flex;
+      flex-direction: column;
+      padding-bottom: var(--zen-toolbox-padding);
+    }
+
+    & #zen-sidebar-foot-buttons {
+      margin-top: auto;
+      width: 100% !important;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--zen-toolbox-padding);
+    }
+
+    /* Expanding the sidebar makes no sense for the rail */
+    & #zen-expand-sidebar-button {
+      display: none !important;
+    }
+
+    /* --- Window controls: stacked vertically at the top of the rail,
+       centered in the available width. Scoped via the attribute set by
+       gZenVerticalTabsManager so no other titlebar buttonbox is hit. --- */
+    & .titlebar-buttonbox-container[zen-rail-window-buttons] {
+      width: 100%;
+      margin: 0 !important;
+      padding-block: calc(var(--zen-toolbox-padding) + 20px) var(--zen-toolbox-padding);
+      justify-content: center;
+      align-items: center;
+      visibility: visible !important;
+      opacity: 1 !important;
+      /* No mono-controls dots placeholder in the rail */
+      background-image: none !important;
+
+      & .titlebar-buttonbox {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin: 0 !important;
+        /* Always visible, regardless of the hover-to-expand behavior */
+        opacity: 1 !important;
+      }
+    }
+
+    @media (-moz-platform: macos) {
+      & .titlebar-buttonbox-container[zen-rail-window-buttons] {
+        /* AppKit always lays the native traffic lights out horizontally;
+         * drop the themed appearance so Gecko hides the native buttons and
+         * show the DOM titlebar buttons styled as traffic lights instead */
+        & .titlebar-buttonbox {
+          appearance: none !important;
+        }
+
+        & .titlebar-button {
+          appearance: none !important;
+          display: flex;
+          width: 12px;
+          height: 12px;
+          padding: 0;
+          border-radius: 50%;
+          visibility: visible;
+          opacity: 1;
+          transition: background 0.15s ease;
+
+          & > .toolbarbutton-icon {
+            display: none;
+          }
+
+          /* Order, top to bottom: close, minimize, zoom */
+          &.titlebar-close {
+            order: -1;
+            background: #ff5f57;
+          }
+
+          &.titlebar-min {
+            background: #febc2e;
+          }
+
+          &.titlebar-max,
+          &.titlebar-restore {
+            background: #28c840;
+          }
+
+          &:hover {
+            filter: brightness(0.8);
+          }
+        }
+
+        /* Gray the traffic lights out until the area is hovered, like
+         * native macOS windows do when they are not focused */
+        &:not(:hover) .titlebar-button {
+          background: light-dark(#c9c9c9, #565656);
+        }
+
+        /* Keep the stock maximized/restore swap working despite the
+         * display override above, so only one zoom button shows */
+        :root:not([sizemode="maximized"], [sizemode="fullscreen"]) & .titlebar-restore,
+        :root:is([sizemode="maximized"], [sizemode="fullscreen"]) & .titlebar-max {
+          display: none !important;
+        }
+      }
+    }
+
+    & #zen-media-controls-toolbar {
+      width: 100% !important;
+      min-width: 0 !important;
+    }
+
+    /* --- Tab strip: restore the horizontal axis --- */
+    & #titlebar {
+      /* Restore window dragging: zen-single-components.css unsets it for
+       * the vertical sidebar, where the workspace empty space handles it */
+      -moz-window-dragging: drag;
+      flex-direction: row;
+      height: auto;
+      width: 100%;
+      min-width: 0;
+    }
+
+    /* The sidebar background gradient does not belong to the tab strip */
+    & #zen-toolbar-background {
+      display: none !important;
+    }
+
+    & #TabsToolbar,
+    & #TabsToolbar-customization-target,
+    & #tabbrowser-tabs {
+      flex-direction: row;
+      height: auto;
+      align-items: center;
+      min-width: 0;
+    }
+
+    & #TabsToolbar {
+      -moz-window-dragging: drag;
+      width: 100%;
+      height: calc(var(--zen-horizontal-tab-height) + var(--zen-toolbox-padding) * 2);
+      padding: 0 var(--zen-toolbox-padding);
+    }
+
+    & #TabsToolbar-customization-target {
+      flex: 1;
+
+      &::after {
+        display: none;
+      }
+    }
+
+    & #tabbrowser-tabs {
+      width: 100%;
+    }
+
+    & #zen-tabs-wrapper {
+      height: auto;
+      min-height: 0;
+      overflow: visible;
+      flex: 1;
+      min-width: 0;
+      margin-left: 0 !important;
+      width: auto !important;
+    }
+
+    & #tabbrowser-arrowscrollbox {
+      height: calc(var(--zen-horizontal-tab-height) + var(--tab-block-margin) * 2);
+      width: 100%;
+    }
+
+    /* --- Workspaces: lay each space's content out on a row --- */
+    & zen-workspace {
+      flex-direction: row;
+      align-items: center;
+      width: 100% !important;
+
+      & > arrowscrollbox {
+        width: 100%;
+      }
+
+      & .zen-current-workspace-indicator {
+        display: none !important;
+      }
+
+      & .zen-workspace-empty-space {
+        display: none;
+      }
+    }
+
+    & .zen-workspace-tabs-section:not(.zen-essentials-container) {
+      flex-direction: row;
+      align-items: center;
+      width: auto !important;
+      min-width: 0 !important;
+      max-width: none !important;
+      padding: 0 !important;
+    }
+
+    & .zen-workspace-normal-tabs-section {
+      flex: 1;
+      min-width: 0 !important;
+    }
+
+    & .pinned-tabs-container-separator {
+      display: none !important;
+    }
+
+    & #zen-current-workspace-indicator-container {
+      display: none !important;
+    }
+
+    /* --- Tab sizing: classic horizontal behavior --- */
+    & #tabbrowser-tabs .tabbrowser-tab:not([zen-glance-tab]) {
+      /* Folder indentation is a vertical-only concept */
+      margin-inline-start: 0 !important;
+    }
+
+    & #tabbrowser-tabs .tabbrowser-tab:not([pinned]):not([zen-essential="true"]) {
+      width: 100%;
+      min-width: var(--tab-min-width, 76px);
+      max-width: 225px;
+      height: var(--zen-horizontal-tab-height);
+    }
+
+    & #tabbrowser-tabs .tabbrowser-tab[pinned]:not([zen-essential="true"]) {
+      width: calc(var(--zen-horizontal-tab-height) + 4px) !important;
+      min-width: 0;
+      height: var(--zen-horizontal-tab-height);
+
+      & .tab-label-container {
+        display: none !important;
+      }
+    }
+
+    /* The collapsed sidebar hides tab labels inside the toolbox; the strip
+     * lives outside of it, but make sure they stay visible regardless */
+    & #tabbrowser-tabs .tabbrowser-tab:not([pinned]) .tab-label-container {
+      display: flex;
+    }
+
+    /* --- Essentials: compact icon row at the start of the strip --- */
+    & #zen-essentials {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      width: auto !important;
+      min-width: 0 !important;
+      margin-left: 0 !important;
+    }
+
+    & .zen-essentials-container:not([hidden="true"]) {
+      position: static;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 2px;
+      min-width: 0 !important;
+      width: auto !important;
+      padding: 0 !important;
+    }
+
+    & .tabbrowser-tab[zen-essential="true"] {
+      width: calc(var(--zen-horizontal-tab-height) + 6px) !important;
+      min-width: 0;
+      height: var(--zen-horizontal-tab-height);
+    }
+
+    /* --- New tab button: always visible, icon only, after the last tab --- */
+    & #tabbrowser-arrowscrollbox-periphery {
+      flex-direction: row;
+      align-items: center;
+      order: 0 !important;
+      margin: 0;
+    }
+
+    & #tabs-newtab-button {
+      display: flex !important;
+      max-height: none;
+    }
+
+    & #tabbrowser-arrowscrollbox-periphery > toolbarbutton {
+      width: auto !important;
+
+      & label {
+        display: none !important;
+      }
+    }
+  }
+}
