@@ -27,7 +27,7 @@
 /* stylelint-disable-next-line media-query-no-invalid */
 @media not -moz-pref("zen.tabs.vertical") {
   :root:not([customizing]) {
-    --zen-horizontal-tab-height: 36px;
+    --zen-horizontal-tab-height: 30px;
 
     /* --- Toolbox: a collapsed icon rail holding the foot buttons.
        Its width comes from the regular collapsed sidebar rules. --- */
@@ -149,6 +149,23 @@
       min-width: 0;
     }
 
+    /* The nav bar row must stay interactive: the tab strip above it is a
+     * window-drag region, and -moz-window-dragging is inherited, so the
+     * buttons (back, reload, …) need an explicit no-drag or the OS eats
+     * their clicks. The URL bar already escapes this because it floats
+     * (position: fixed). Also keep the whole row above the web content. */
+    & #zen-appcontent-navbar-wrapper {
+      position: relative;
+      z-index: 4;
+    }
+
+    & #zen-appcontent-navbar-container,
+    & #nav-bar,
+    & #nav-bar-customization-target,
+    & #PersonalToolbar {
+      -moz-window-dragging: no-drag;
+    }
+
     /* The sidebar background gradient does not belong to the tab strip */
     & #zen-toolbar-background {
       display: none !important;
@@ -158,16 +175,32 @@
     & #TabsToolbar-customization-target,
     & #tabbrowser-tabs {
       flex-direction: row;
-      height: auto;
       align-items: center;
       min-width: 0;
     }
 
+    /* --strip-height: the height of the whole tab row. Every level of the
+       strip is pinned to it. Without this, the arrowscrollbox keeps the tall
+       min-height it inherits from the vertical layout (~147px); centered in
+       the 48px toolbar it overflows downward and paints over the nav bar,
+       stealing its clicks. */
+    --zen-strip-height: calc(var(--zen-horizontal-tab-height) + var(--zen-toolbox-padding) * 2);
+
     & #TabsToolbar {
       -moz-window-dragging: drag;
       width: 100%;
-      height: calc(var(--zen-horizontal-tab-height) + var(--zen-toolbox-padding) * 2);
+      height: var(--zen-strip-height);
       padding: 0 var(--zen-toolbox-padding);
+      overflow: clip;
+    }
+
+    & #TabsToolbar-customization-target,
+    & #zen-tabs-wrapper,
+    & #tabbrowser-arrowscrollbox,
+    & #tabbrowser-tabs {
+      height: var(--zen-strip-height) !important;
+      min-height: 0 !important;
+      max-height: var(--zen-strip-height) !important;
     }
 
     & #TabsToolbar-customization-target {
@@ -183,9 +216,7 @@
     }
 
     & #zen-tabs-wrapper {
-      height: auto;
-      min-height: 0;
-      overflow: visible;
+      overflow: clip;
       flex: 1;
       min-width: 0;
       margin-left: 0 !important;
@@ -193,7 +224,6 @@
     }
 
     & #tabbrowser-arrowscrollbox {
-      height: calc(var(--zen-horizontal-tab-height) + var(--tab-block-margin) * 2);
       width: 100%;
     }
 
@@ -239,6 +269,12 @@
     }
 
     /* --- Tab sizing: classic horizontal behavior --- */
+    & #tabbrowser-tabs {
+      /* Firefox sets a 36px min-height on the tab pill which overrides our
+         height; pin it to the horizontal tab height so the tabs shrink too */
+      --tab-min-height: var(--zen-horizontal-tab-height);
+    }
+
     & #tabbrowser-tabs .tabbrowser-tab:not([zen-glance-tab]) {
       /* Folder indentation is a vertical-only concept */
       margin-inline-start: 0 !important;
@@ -246,9 +282,25 @@
 
     & #tabbrowser-tabs .tabbrowser-tab:not([pinned]):not([zen-essential="true"]) {
       width: 100%;
-      min-width: var(--tab-min-width, 76px);
-      max-width: 225px;
+      min-width: var(--tab-min-width, 66px);
+      max-width: 185px;
       height: var(--zen-horizontal-tab-height);
+      font-size: 0.85em;
+    }
+
+    /* Close button: hidden by default, revealed on hover over the tab. The
+       vertical layout's reveal rule is scoped to [zen-sidebar-expanded],
+       which is off in horizontal mode, so re-add it here. */
+    & #tabbrowser-tabs .tabbrowser-tab:not([pinned]):not([zen-essential="true"]) {
+      &:not(:hover) .tab-close-button {
+        display: none;
+      }
+
+      &:is(:hover, [multiselected][selected]) .tab-close-button {
+        display: block;
+        --tab-inline-padding: 0;
+        margin-inline-end: 0;
+      }
     }
 
     & #tabbrowser-tabs .tabbrowser-tab[pinned]:not([zen-essential="true"]) {
